@@ -3,8 +3,8 @@
  * components/cover.js
  *
  * Generates deterministic, dependency-free SVG cover art as a data URI.
- * Every item references a palette index in its data; the same item always
- * renders the same artwork, so no image assets need shipping.
+ * Items may ship a real cover image (`image` in their data); otherwise a
+ * palette index in their data renders the same procedural artwork every time.
  */
 
 import { initials } from "../utils/helpers.js";
@@ -38,6 +38,7 @@ export function palette(seed = 1) {
  * @returns {string} Data URI usable in an <img src>.
  */
 export function coverUrl(item) {
+  if (item.image) return item.image;
   const [c1, c2] = palette(item.cover);
   const text = initials(item.name || item.title || item.id || "PR");
 

@@ -2963,9 +2963,9 @@ table {
   margin-bottom: var(--sp-6);
 }
 .detail-cover {
-  width: 180px;
+  width: 260px;
   flex-shrink: 0;
-  aspect-ratio: 1;
+  aspect-ratio: 16 / 10;
   border-radius: var(--radius-lg);
   overflow: hidden;
   border: 1px solid var(--border);

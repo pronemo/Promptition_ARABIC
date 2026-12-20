@@ -13,6 +13,7 @@ import { fetchCollection } from "../utils/data.js";
 import { detailUrl } from "../core/router.js";
 import { formatDate } from "../utils/helpers.js";
 import { t, getLang } from "../core/i18n.js";
+import { coverUrl } from "../components/cover.js";
 
 async function bootArticles() {
   await initApp();
@@ -41,6 +42,9 @@ async function bootArticles() {
           const description = localized?.description || item.summary || item.description || "";
           return `
         <article class="card" data-type="tutorials" data-id="${escapeHtml(item.id)}">
+          <div class="card-cover">
+            <img src="${escapeHtml(coverUrl(item))}" alt="" width="640" height="400" loading="lazy" decoding="async">
+          </div>
           <div class="card-body">
             <div class="card-tags">
               ${icon("i-bookmark")}

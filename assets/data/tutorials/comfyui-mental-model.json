@@ -61,6 +61,7 @@
   "rating": 4.8,
   "ratingsCount": 0,
   "cover": 7,
+  "image": "assets/images/articles/comfyui-mental-model.svg",
   "featured": true,
   "summary": "Before you learn which button to press, learn how to think. ComfyUI's node graph is not a maze — it is a pipeline shown honestly. Once the mental model clicks, every workflow in the ecosystem becomes readable.",
   "content": [

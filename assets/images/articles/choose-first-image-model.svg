@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" role="img" aria-label="Choosing between glowing AI model orbs on a balance above a GPU chip">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#171233"/><stop offset=".55" stop-color="#24165c"/><stop offset="1" stop-color="#0b2a4a"/>
+    </linearGradient>
+    <radialGradient id="orbA" cx=".35" cy=".3" r=".9">
+      <stop offset="0" stop-color="#a5f3fc"/><stop offset=".45" stop-color="#22d3ee"/><stop offset="1" stop-color="#0369a1"/>
+    </radialGradient>
+    <radialGradient id="orbB" cx=".35" cy=".3" r=".9">
+      <stop offset="0" stop-color="#f5d0fe"/><stop offset=".45" stop-color="#a855f7"/><stop offset="1" stop-color="#6d28d9"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fde68a"/><stop offset="1" stop-color="#f59e0b"/>
+    </linearGradient>
+    <pattern id="dots" width="34" height="34" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="2" fill="#ffffff" fill-opacity=".10"/>
+    </pattern>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="16"/></filter>
+  </defs>
+  <rect width="640" height="400" fill="url(#bg)"/>
+  <rect width="640" height="400" fill="url(#dots)"/>
+  <circle cx="150" cy="105" r="95" fill="#22d3ee" opacity=".28" filter="url(#soft)"/>
+  <circle cx="500" cy="90" r="110" fill="#a855f7" opacity=".32" filter="url(#soft)"/>
+  <circle cx="86" cy="66" r="3" fill="#fff" opacity=".8"/><circle cx="560" cy="52" r="2.5" fill="#fff" opacity=".7"/>
+  <circle cx="430" cy="42" r="2" fill="#fff" opacity=".6"/><circle cx="210" cy="48" r="2" fill="#fff" opacity=".6"/>
+  <!-- balance beam -->
+  <g stroke="url(#gold)" stroke-width="7" stroke-linecap="round">
+    <line x1="320" y1="92" x2="320" y2="268"/>
+    <line x1="150" y1="118" x2="490" y2="104"/>
+  </g>
+  <circle cx="320" cy="92" r="15" fill="url(#gold)"/>
+  <circle cx="320" cy="92" r="6" fill="#fff7ed"/>
+  <!-- hangers -->
+  <g stroke="#fcd34d" stroke-width="3.5" stroke-linecap="round" opacity=".95">
+    <line x1="158" y1="117" x2="112" y2="196"/><line x1="158" y1="117" x2="204" y2="196"/>
+    <line x1="482" y1="105" x2="430" y2="188"/><line x1="482" y1="105" x2="534" y2="188"/>
+  </g>
+  <!-- orbs -->
+  <circle cx="158" cy="158" r="42" fill="url(#orbA)"/>
+  <ellipse cx="143" cy="140" rx="15" ry="10" fill="#fff" opacity=".55" transform="rotate(-24 143 140)"/>
+  <circle cx="482" cy="140" r="54" fill="url(#orbB)"/>
+  <ellipse cx="462" cy="118" rx="19" ry="12" fill="#fff" opacity=".5" transform="rotate(-24 462 118)"/>
+  <g fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="2">
+    <ellipse cx="158" cy="158" rx="58" ry="16" transform="rotate(-14 158 158)"/>
+    <ellipse cx="482" cy="140" rx="74" ry="20" transform="rotate(-14 482 140)"/>
+  </g>
+  <!-- pans -->
+  <path d="M92 198 Q158 240 224 198 L210 198 Q158 226 106 198 Z" fill="url(#gold)"/>
+  <path d="M408 190 Q482 238 556 190 L540 190 Q482 222 424 190 Z" fill="url(#gold)"/>
+  <!-- GPU chip base -->
+  <g>
+    <rect x="238" y="272" width="164" height="74" rx="14" fill="#111827" stroke="#38bdf8" stroke-opacity=".55" stroke-width="2"/>
+    <rect x="266" y="290" width="108" height="38" rx="8" fill="#1e293b" stroke="#a855f7" stroke-opacity=".7"/>
+    <circle cx="320" cy="309" r="11" fill="none" stroke="#22d3ee" stroke-width="3"/>
+    <g stroke="#38bdf8" stroke-width="4" stroke-linecap="round" opacity=".85">
+      <line x1="258" y1="272" x2="258" y2="254"/><line x1="292" y1="272" x2="292" y2="254"/>
+      <line x1="348" y1="272" x2="348" y2="254"/><line x1="382" y1="272" x2="382" y2="254"/>
+      <line x1="258" y1="346" x2="258" y2="362"/><line x1="292" y1="346" x2="292" y2="362"/>
+      <line x1="348" y1="346" x2="348" y2="362"/><line x1="382" y1="346" x2="382" y2="362"/>
+    </g>
+    <path d="M238 309 H196 M402 309 H444" stroke="#a855f7" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+    <circle cx="192" cy="309" r="5" fill="#a855f7"/><circle cx="448" cy="309" r="5" fill="#22d3ee"/>
+  </g>
+  <path d="M96 356 Q320 330 544 356" fill="none" stroke="#fff" stroke-opacity=".14" stroke-width="3" stroke-linecap="round"/>
+</svg>

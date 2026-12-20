@@ -62,6 +62,7 @@
   "rating": 4.7,
   "ratingsCount": 568,
   "cover": 6,
+  "image": "assets/images/articles/controlnet-workflows.svg",
   "featured": false,
   "summary": "Pose, depth, canny, lineart and IPAdapter — five composition-locking workflows that turn text-to-image from a lottery into a directed process.",
   "content": [

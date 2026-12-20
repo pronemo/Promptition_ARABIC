@@ -32,6 +32,7 @@
         "guide"
       ],
       "cover": 1,
+      "image": "assets/images/articles/start-here-learning-path.svg",
       "featured": true
     },
     {
@@ -65,6 +66,7 @@
         "choosing"
       ],
       "cover": 3,
+      "image": "assets/images/articles/choose-first-image-model.svg",
       "featured": true
     },
     {
@@ -225,6 +227,7 @@
         "best-practices"
       ],
       "cover": 5,
+      "image": "assets/images/articles/prompt-engineering-guide.svg",
       "featured": true
     },
     {
@@ -257,6 +260,7 @@
         "composition"
       ],
       "cover": 6,
+      "image": "assets/images/articles/controlnet-workflows.svg",
       "featured": false
     },
     {
@@ -291,6 +295,7 @@
         "guide"
       ],
       "cover": 7,
+      "image": "assets/images/articles/comfyui-mental-model.svg",
       "featured": true
     },
     {
@@ -325,6 +330,7 @@
         "guide"
       ],
       "cover": 8,
+      "image": "assets/images/articles/flux-vs-sdxl.svg",
       "featured": true
     }
   ]

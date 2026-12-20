@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" role="img" aria-label="Two contrasting glowing orbs facing off across a VS divider">
+  <defs>
+    <linearGradient id="left" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2e1065"/><stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+    <linearGradient id="right" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#082f49"/><stop offset="1" stop-color="#0891b2"/>
+    </linearGradient>
+    <radialGradient id="orbL" cx=".35" cy=".3" r=".95">
+      <stop offset="0" stop-color="#fae8ff"/><stop offset=".4" stop-color="#c084fc"/><stop offset="1" stop-color="#6d28d9"/>
+    </radialGradient>
+    <radialGradient id="orbR" cx=".35" cy=".3" r=".95">
+      <stop offset="0" stop-color="#ecfeff"/><stop offset=".4" stop-color="#22d3ee"/><stop offset="1" stop-color="#0369a1"/>
+    </radialGradient>
+    <linearGradient id="bolt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fde68a"/><stop offset="1" stop-color="#f59e0b"/>
+    </linearGradient>
+    <pattern id="dots" width="34" height="34" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="2" fill="#ffffff" fill-opacity=".10"/>
+    </pattern>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="16"/></filter>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#020617" flood-opacity=".45"/>
+    </filter>
+  </defs>
+  <path d="M0 0 H352 L288 400 H0Z" fill="url(#left)"/>
+  <path d="M352 0 H640 V400 H288Z" fill="url(#right)"/>
+  <rect width="640" height="400" fill="url(#dots)"/>
+  <circle cx="158" cy="176" r="105" fill="#a855f7" opacity=".4" filter="url(#soft)"/>
+  <circle cx="492" cy="176" r="100" fill="#22d3ee" opacity=".35" filter="url(#soft)"/>
+  <!-- speed lines -->
+  <g stroke-linecap="round" opacity=".55">
+    <path d="M36 92 H128 M24 132 H104 M44 292 H136" stroke="#e9d5ff" stroke-width="6"/>
+    <path d="M512 92 H604 M536 132 H616 M504 292 H596" stroke="#a5f3fc" stroke-width="6"/>
+  </g>
+  <!-- orbs -->
+  <circle cx="166" cy="182" r="82" fill="url(#orbL)"/>
+  <ellipse cx="136" cy="146" rx="28" ry="17" fill="#fff" opacity=".5" transform="rotate(-24 136 146)"/>
+  <g fill="none" stroke="#f5d0fe" stroke-opacity=".55" stroke-width="3">
+    <ellipse cx="166" cy="182" rx="112" ry="30" transform="rotate(-16 166 182)"/>
+    <path d="M104 138 Q166 108 228 138" stroke-dasharray="3 9"/>
+  </g>
+  <circle cx="482" cy="182" r="74" fill="url(#orbR)"/>
+  <ellipse cx="456" cy="150" rx="24" ry="15" fill="#fff" opacity=".55" transform="rotate(-24 456 150)"/>
+  <g fill="none" stroke="#a5f3fc" stroke-opacity=".55" stroke-width="3">
+    <ellipse cx="482" cy="182" rx="102" ry="27" transform="rotate(14 482 182)"/>
+    <path d="M428 140 Q482 114 536 140" stroke-dasharray="3 9"/>
+  </g>
+  <!-- labels -->
+  <g font-family="Segoe UI, Arial, sans-serif" font-weight="800" text-anchor="middle">
+    <rect x="84" y="296" width="164" height="46" rx="23" fill="#0f172a" opacity=".62"/>
+    <text x="166" y="327" font-size="27" fill="#f5d0fe" letter-spacing="3">FLUX.1</text>
+    <rect x="406" y="296" width="152" height="46" rx="23" fill="#0f172a" opacity=".62"/>
+    <text x="482" y="327" font-size="27" fill="#a5f3fc" letter-spacing="4">SDXL</text>
+  </g>
+  <!-- VS divider -->
+  <path d="M352 0 L288 400" stroke="#ffffff" stroke-opacity=".35" stroke-width="4"/>
+  <path d="M338 26 L306 150 L344 150 L292 300 L368 128 L330 128 L366 26Z" fill="url(#bolt)" opacity=".28"/>
+  <g filter="url(#shadow)">
+    <circle cx="320" cy="190" r="52" fill="#fff7ed"/>
+    <circle cx="320" cy="190" r="52" fill="none" stroke="url(#bolt)" stroke-width="7"/>
+  </g>
+  <text x="320" y="207" font-family="Segoe UI, Arial, sans-serif" font-size="42" font-weight="900" fill="#92400e" text-anchor="middle" letter-spacing="1">VS</text>
+  <!-- sparks -->
+  <g fill="#fde68a">
+    <path d="M262 92 l4 11 11 4 -11 4 -4 11 -4-11 -11-4 11-4Z"/>
+    <path d="M392 286 l4 11 11 4 -11 4 -4 11 -4-11 -11-4 11-4Z"/>
+    <path d="M92 52 l3 8 8 3 -8 3 -3 8 -3-8 -8-3 8-3Z" opacity=".9"/>
+    <path d="M560 52 l3 8 8 3 -8 3 -3 8 -3-8 -8-3 8-3Z" opacity=".9"/>
+  </g>
+</svg>

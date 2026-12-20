@@ -72,6 +72,7 @@
   "readTime": "6 min",
   "difficulty": "Beginner",
   "cover": 1,
+  "image": "assets/images/articles/start-here-learning-path.svg",
   "featured": true,
   "summary": "The library has nine collections, which can feel overwhelming at first. This path orders the route for you: one model, a ready-made prompt, your first workflow, then styles and deeper reading — every step with real items from the library you can open and try right away.",
   "content": [

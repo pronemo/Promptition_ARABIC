@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" role="img" aria-label="A winding stepping-stone path with flags leading toward a sunrise">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1e1b4b"/><stop offset=".45" stop-color="#7c3aed"/><stop offset=".75" stop-color="#f472b6"/><stop offset="1" stop-color="#fdba74"/>
+    </linearGradient>
+    <radialGradient id="sun" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#fff7ed"/><stop offset=".55" stop-color="#fde68a"/><stop offset="1" stop-color="#f59e0b"/>
+    </radialGradient>
+    <linearGradient id="hillA" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#134e4a"/><stop offset="1" stop-color="#042f2e"/>
+    </linearGradient>
+    <linearGradient id="hillB" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#065f46"/><stop offset="1" stop-color="#022c22"/>
+    </linearGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="14"/></filter>
+  </defs>
+  <rect width="640" height="400" fill="url(#sky)"/>
+  <circle cx="452" cy="168" r="105" fill="#fbbf24" opacity=".45" filter="url(#soft)"/>
+  <circle cx="452" cy="168" r="58" fill="url(#sun)"/>
+  <g fill="#fff">
+    <circle cx="80" cy="56" r="2.6" opacity=".9"/><circle cx="168" cy="38" r="2" opacity=".7"/>
+    <circle cx="262" cy="70" r="2.4" opacity=".8"/><circle cx="352" cy="40" r="1.8" opacity=".6"/>
+    <circle cx="566" cy="64" r="2.2" opacity=".7"/><circle cx="120" cy="112" r="1.8" opacity=".55"/>
+  </g>
+  <path d="M70 96 q14-12 28 0 M104 84 q12-10 24 0" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="3" stroke-linecap="round"/>
+  <!-- distant hills -->
+  <path d="M0 252 Q130 196 268 238 T640 226 V400 H0 Z" fill="url(#hillA)" opacity=".88"/>
+  <path d="M0 300 Q170 248 340 288 T640 282 V400 H0 Z" fill="url(#hillB)"/>
+  <!-- winding path -->
+  <path d="M118 400 C180 348 150 326 226 306 C302 286 300 262 372 248 C430 237 446 224 452 206" fill="none" stroke="#fde68a" stroke-width="26" stroke-linecap="round" opacity=".28"/>
+  <path d="M118 400 C180 348 150 326 226 306 C302 286 300 262 372 248 C430 237 446 224 452 206" fill="none" stroke="#fff7ed" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 18" opacity=".95"/>
+  <!-- stepping stones -->
+  <g fill="#fef3c7">
+    <ellipse cx="128" cy="382" rx="34" ry="11"/><ellipse cx="176" cy="342" rx="28" ry="9"/>
+    <ellipse cx="222" cy="308" rx="24" ry="8"/><ellipse cx="292" cy="282" rx="20" ry="7"/>
+    <ellipse cx="362" cy="254" rx="16" ry="6"/><ellipse cx="424" cy="232" rx="13" ry="5"/>
+  </g>
+  <g fill="#f59e0b" opacity=".35">
+    <ellipse cx="128" cy="378" rx="34" ry="8"/><ellipse cx="222" cy="305" rx="24" ry="6"/><ellipse cx="362" cy="252" rx="16" ry="4.5"/>
+  </g>
+  <!-- flags -->
+  <g stroke-linecap="round">
+    <line x1="196" y1="330" x2="196" y2="282" stroke="#fff7ed" stroke-width="4"/>
+    <path d="M196 282 L232 292 L196 304 Z" fill="#22d3ee"/>
+    <line x1="330" y1="272" x2="330" y2="230" stroke="#fff7ed" stroke-width="4"/>
+    <path d="M330 230 L362 239 L330 250 Z" fill="#f472b6"/>
+    <line x1="452" y1="214" x2="452" y2="168" stroke="#fff7ed" stroke-width="4"/>
+    <path d="M452 168 L490 178 L452 190 Z" fill="#f59e0b"/>
+  </g>
+  <!-- sparkle milestones -->
+  <g fill="#fff7ed">
+    <path d="M258 238 l4 11 11 4 -11 4 -4 11 -4-11 -11-4 11-4Z"/>
+    <path d="M520 150 l3 9 9 3 -9 3 -3 9 -3-9 -9-3 9-3Z" opacity=".9"/>
+    <path d="M96 190 l3 8 8 3 -8 3 -3 8 -3-8 -8-3 8-3Z" opacity=".8"/>
+  </g>
+  <!-- foreground grass silhouettes -->
+  <g stroke="#022c22" stroke-width="5" stroke-linecap="round">
+    <path d="M40 400 q4-26 -6-40 M58 400 q8-22 20-30 M584 400 q-4-26 6-40 M604 400 q-10-20 -22-28"/>
+  </g>
+</svg>

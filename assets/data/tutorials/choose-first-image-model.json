@@ -76,6 +76,7 @@
   "readTime": "8 min",
   "difficulty": "Beginner",
   "cover": 3,
+  "image": "assets/images/articles/choose-first-image-model.svg",
   "featured": true,
   "summary": "The first model you pick shapes your whole early experience: generation speed, image quality, and how many LoRAs and styles are available to you. The good news is the choice is simpler than it looks — start from your GPU, then the kind of images you want to make, and the decision becomes clear.",
   "content": [

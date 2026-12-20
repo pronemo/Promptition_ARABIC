@@ -60,6 +60,7 @@
   "rating": 4.8,
   "ratingsCount": 0,
   "cover": 8,
+  "image": "assets/images/articles/flux-vs-sdxl.svg",
   "featured": true,
   "summary": "Two generations of open models, two very different trade-offs. This is a practical guide to deciding whether FLUX.1 or SDXL deserves to be your default checkpoint — based on hardware, workflow and the kind of images you actually make.",
   "content": [

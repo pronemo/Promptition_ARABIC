@@ -49,6 +49,7 @@
   "rating": 4.8,
   "ratingsCount": 921,
   "cover": 5,
+  "image": "assets/images/articles/prompt-engineering-guide.svg",
   "featured": true,
   "summary": "There is no magic syntax — there is structure, weighting, and knowing what the model actually attends to. A field-tested framework for writing prompts that behave.",
   "content": [
