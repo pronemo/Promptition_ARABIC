@@ -13,7 +13,7 @@ import { CONFIG } from "./config.js";
 
 const STORAGE_KEY = "promptition:lang";
 const SUPPORTED = ["en", "ar"];
-const DEFAULT_LANG = "en";
+const DEFAULT_LANG = "ar";
 
 /** Load a translation dictionary (sync, bundled). */
 function loadDict(lang) {

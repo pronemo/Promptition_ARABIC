@@ -12,7 +12,7 @@ import { icon, escapeHtml, render, qs } from "../utils/dom.js";
 import { fetchCollection } from "../utils/data.js";
 import { detailUrl } from "../core/router.js";
 import { formatDate } from "../utils/helpers.js";
-import { t } from "../core/i18n.js";
+import { t, getLang } from "../core/i18n.js";
 
 async function bootArticles() {
   await initApp();
@@ -29,29 +29,39 @@ async function bootArticles() {
     return;
   }
 
+  if (empty) empty.hidden = true;
   const config = getCollection("tutorials");
   render(
     list,
     articles
       .map(
-        (item) => `
+        (item) => {
+          const localized = getLang() === "ar" ? item.ar : null;
+          const title = localized?.title || item.title;
+          const description = localized?.description || item.summary || item.description || "";
+          return `
         <article class="card" data-type="tutorials" data-id="${escapeHtml(item.id)}">
           <div class="card-body">
             <div class="card-tags">
               ${icon("i-bookmark")}
               <span class="badge badge-brand">${escapeHtml(item.readTime || t("Article"))}</span>
             </div>
-            <h3 class="card-title"><a href="${detailUrl(config, item.id)}">${escapeHtml(item.title)}</a></h3>
-            <p class="card-desc">${escapeHtml(item.summary || item.description || "")}</p>
+            <h3 class="card-title"><a href="${detailUrl(config, item.id)}">${escapeHtml(title)}</a></h3>
+            <p class="card-desc">${escapeHtml(description)}</p>
             <div class="card-meta">
               <span class="meta-item">${icon("i-user")}${escapeHtml(item.author || "")}</span>
               <span class="meta-item">${icon("i-calendar")}${formatDate(item.published)}</span>
             </div>
           </div>
-        </article>`
+        </article>`;
+        }
       )
       .join("")
   );
 }
+
+window.addEventListener("promptition:lang", () => {
+  bootArticles();
+});
 
 bootArticles();
