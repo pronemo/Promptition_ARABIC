@@ -1,0 +1,70 @@
+{
+  "id": "golden-hour-portrait",
+  "ar": {
+    "name": "بورتريه الساعة الذهبية",
+    "category": "بورتريه",
+    "description": "بورتريه دافئ بإضاءة الغروب الذهبية وتوهج طبيعي على البشرة، مثالي لصور السوشيال ميديا والملفات الشخصية.",
+    "positive": "بورتريه لامرأة شابة في ضوء الساعة الذهبية، شمس غاربة دافئة من الجانب، توهج ذهبي على البشرة، شعر يتطاير بخفة في النسيم، خلفية طبيعية ضبابية بألوان دافئة، عدسة 85مم، عمق ميداني ضحل، تفاصيل بشرة طبيعية، تصوير فوتوغرافي واقعي، حدة فائقة",
+    "negative": "ضبابي، جودة منخفضة، تشوه، أيدي مشوهة، أصابع زائدة، علامة مائية، نص، شعار، إضاءة قاسية، ظلال سوداء، بشرة بلاستيكية",
+    "settings": {
+      "width": 832,
+      "height": 1248,
+      "steps": 30,
+      "cfg": 5.0,
+      "sampler": "dpmpp_2m",
+      "model": "SDXL",
+      "aspect": "2:3"
+    },
+    "tags": [
+      "بورتريه",
+      "غروب",
+      "إضاءة طبيعية",
+      "واقعي"
+    ],
+    "examples": [
+      {
+        "title": "بورتريه على الشاطئ",
+        "positive": "بورتريه لرجل عند الغروب على الشاطئ، ضوء ذهبي دافئ، بحر ضبابي في الخلفية، عدسة 85مم، واقعي"
+      }
+    ]
+  },
+  "name": "Golden Hour Portrait",
+  "type": "prompt",
+  "category": "Portrait",
+  "cover": 2,
+  "featured": true,
+  "description": "A warm portrait in golden sunset light with a natural skin glow, perfect for social media and profile photos.",
+  "positive": "portrait of a young woman in golden hour light, warm setting sun from the side, golden glow on skin, hair gently moving in the breeze, blurred warm nature background, 85mm lens, shallow depth of field, natural skin texture, photorealistic, ultra sharp",
+  "negative": "blurry, low quality, deformed, distorted hands, extra fingers, watermark, text, logo, harsh lighting, black shadows, plastic skin",
+  "settings": {
+    "width": 832,
+    "height": 1248,
+    "steps": 30,
+    "cfg": 5.0,
+    "sampler": "dpmpp_2m",
+    "model": "SDXL",
+    "aspect": "2:3"
+  },
+  "tags": [
+    "portrait",
+    "golden-hour",
+    "natural-light",
+    "photorealistic"
+  ],
+  "compatibleModels": [
+    "sdxl-base",
+    "juggernaut-xl",
+    "dreamshaper-xl"
+  ],
+  "examples": [
+    {
+      "title": "Beach portrait",
+      "positive": "portrait of a man at sunset on the beach, warm golden light, blurred sea in the background, 85mm lens, photorealistic"
+    }
+  ],
+  "related": [
+    "photorealistic-portrait",
+    "cinematic-portrait",
+    "corporate-headshot"
+  ]
+}

@@ -1,8 +1,72 @@
 {
   "type": "tutorials",
-  "updated": "2026-08-01",
-  "count": 8,
+  "updated": "2026-12-20",
+  "count": 10,
   "items": [
+    {
+      "id": "start-here-learning-path",
+      "ar": {
+        "title": "ابدأ هنا: مسار تعلّم للمبتدئ",
+        "category": "أدلة",
+        "difficulty": "مبتدئ",
+        "description": "مسار عملي خطوة بخطوة يمشي بيك في مجموعات برومبتشن بالترتيب: من اختيار الموديل وأول برومبت، لحد سير العمل والأساليب.",
+        "tags": [
+          "مبتدئ",
+          "مسار تعلم",
+          "بدء",
+          "دليل"
+        ]
+      },
+      "title": "Start Here: A Beginner Learning Path",
+      "type": "article",
+      "category": "Guides",
+      "author": "Promptition",
+      "published": "2026-12-20",
+      "readTime": "6 min",
+      "difficulty": "Beginner",
+      "description": "A practical step-by-step path through the Promptition collections in order: from choosing a model and your first prompt to workflows and styles.",
+      "tags": [
+        "beginner",
+        "learning-path",
+        "getting-started",
+        "guide"
+      ],
+      "cover": 1,
+      "featured": true
+    },
+    {
+      "id": "choose-first-image-model",
+      "ar": {
+        "title": "إزاي تختار أول موديل لتوليد الصور؟",
+        "category": "أدلة",
+        "difficulty": "مبتدئ",
+        "description": "دليل بسيط للمبتدئين لاختيار أول موديل توليد صور يناسب كارت الشاشة ونوع الصور اللي عايز تعملها، من غير ما تغرق في المقارنات.",
+        "tags": [
+          "مبتدئ",
+          "موديلات",
+          "دليل",
+          "بدء",
+          "اختيار"
+        ]
+      },
+      "title": "How to Choose Your First Image Model",
+      "type": "article",
+      "category": "Guides",
+      "author": "Promptition",
+      "published": "2026-12-20",
+      "readTime": "8 min",
+      "difficulty": "Beginner",
+      "description": "A simple beginner guide to picking your first image model based on your GPU and the kind of images you want to make, without drowning in comparisons.",
+      "tags": [
+        "beginner",
+        "models",
+        "guide",
+        "getting-started",
+        "choosing"
+      ],
+      "cover": 3,
+      "featured": true
+    },
     {
       "id": "comfyui-beginners",
       "ar": {
@@ -10,7 +74,12 @@
         "category": "ComfyUI",
         "difficulty": "مبتدئ",
         "description": "ثبّت ComfyUI، وافهم مخطط العُقد، وأنتج أول صورة لك في أقل من خمس عشرة دقيقة.",
-        "tags": ["comfyui", "مبتدئ", "إعداد", "عُقد"]
+        "tags": [
+          "comfyui",
+          "مبتدئ",
+          "إعداد",
+          "عُقد"
+        ]
       },
       "title": "ComfyUI for Absolute Beginners",
       "type": "tutorial",
@@ -21,7 +90,12 @@
       "difficulty": "Beginner",
       "rating": 4.9,
       "description": "Install ComfyUI, understand the node graph and produce your first image in under fifteen minutes.",
-      "tags": ["comfyui", "beginner", "setup", "nodes"],
+      "tags": [
+        "comfyui",
+        "beginner",
+        "setup",
+        "nodes"
+      ],
       "cover": 1,
       "featured": true
     },
@@ -32,7 +106,12 @@
         "category": "تقنية",
         "difficulty": "متوسط",
         "description": "ماذا تفعل الخطوات وCFG والسامبلرات فعلًا، مع مقارنات ملموسة قبل وبعد خاصة بـ SDXL.",
-        "tags": ["sdxl", "معلمات", "سامبلر", "cfg"]
+        "tags": [
+          "sdxl",
+          "معلمات",
+          "سامبلر",
+          "cfg"
+        ]
       },
       "title": "SDXL Parameters Explained: Step Count, CFG & Samplers",
       "type": "tutorial",
@@ -43,7 +122,12 @@
       "difficulty": "Intermediate",
       "rating": 4.8,
       "description": "What steps, CFG and samplers actually do, with concrete before-and-after comparisons for SDXL.",
-      "tags": ["sdxl", "parameters", "sampler", "cfg"],
+      "tags": [
+        "sdxl",
+        "parameters",
+        "sampler",
+        "cfg"
+      ],
       "cover": 2,
       "featured": true
     },
@@ -54,7 +138,12 @@
         "category": "تدريب",
         "difficulty": "متقدم",
         "description": "دليل خطوة بخطوة مع kohya_ss من تجهيز مجموعة البيانات إلى LoRA مفاهيمي يعمل لصور عشر صور.",
-        "tags": ["lora", "تدريب", "kohya", "sdxl"]
+        "tags": [
+          "lora",
+          "تدريب",
+          "kohya",
+          "sdxl"
+        ]
       },
       "title": "Train Your First LoRA (SDXL)",
       "type": "tutorial",
@@ -65,7 +154,12 @@
       "difficulty": "Advanced",
       "rating": 4.9,
       "description": "A step-by-step kohya_ss walkthrough from dataset prep to a working 10-image concept LoRA.",
-      "tags": ["lora", "training", "kohya", "sdxl"],
+      "tags": [
+        "lora",
+        "training",
+        "kohya",
+        "sdxl"
+      ],
       "cover": 3,
       "featured": true
     },
@@ -76,7 +170,12 @@
         "category": "الأجهزة",
         "difficulty": "متوسط",
         "description": "كمّمة وGGUF وحيل التقسيم التي تجعل محولًا بـ 12 مليار معلمة يعمل مريحًا على 8 جيجابايت من VRAM.",
-        "tags": ["flux", "كمّمة", "vram", "gguf"]
+        "tags": [
+          "flux",
+          "كمّمة",
+          "vram",
+          "gguf"
+        ]
       },
       "title": "Running FLUX.1 on an 8 GB GPU",
       "type": "tutorial",
@@ -87,7 +186,12 @@
       "difficulty": "Intermediate",
       "rating": 4.7,
       "description": "Quantization, GGUF and tiling tricks that make a 12B transformer fit comfortably on 8 GB of VRAM.",
-      "tags": ["flux", "quantization", "vram", "gguf"],
+      "tags": [
+        "flux",
+        "quantization",
+        "vram",
+        "gguf"
+      ],
       "cover": 4,
       "featured": false
     },
@@ -98,7 +202,12 @@
         "category": "أدلة",
         "difficulty": "جميع المستويات",
         "description": "البنية، والأوزان، والمساحة السلبية، ورموز الأسلوب — إطار عمل مجرَّب ميدانيًا لبرومبتات أفضل.",
-        "tags": ["برومبتات", "دليل", "تقنية", "أفضل الممارسات"]
+        "tags": [
+          "برومبتات",
+          "دليل",
+          "تقنية",
+          "أفضل الممارسات"
+        ]
       },
       "title": "The Practical Prompt Engineering Guide",
       "type": "article",
@@ -109,7 +218,12 @@
       "difficulty": "All Levels",
       "rating": 4.8,
       "description": "Structure, weighting, negative space and style tokens — a field-tested framework for better prompts.",
-      "tags": ["prompts", "guide", "technique", "best-practices"],
+      "tags": [
+        "prompts",
+        "guide",
+        "technique",
+        "best-practices"
+      ],
       "cover": 5,
       "featured": true
     },
@@ -120,7 +234,12 @@
         "category": "ComfyUI",
         "difficulty": "متقدم",
         "description": "الوضعية، والعمق، وCanny، وLineart، وIPAdapter — خمسة سير عمل تحبس التكوين ويمكنك نسخها اليوم.",
-        "tags": ["controlnet", "سير عمل", "comfyui", "تكوين"]
+        "tags": [
+          "controlnet",
+          "سير عمل",
+          "comfyui",
+          "تكوين"
+        ]
       },
       "title": "5 ControlNet Workflows That Change Everything",
       "type": "article",
@@ -131,7 +250,12 @@
       "difficulty": "Advanced",
       "rating": 4.7,
       "description": "Pose, depth, canny, lineart and IPAdapter — five composition-locking workflows you can copy today.",
-      "tags": ["controlnet", "workflows", "comfyui", "composition"],
+      "tags": [
+        "controlnet",
+        "workflows",
+        "comfyui",
+        "composition"
+      ],
       "cover": 6,
       "featured": false
     },
@@ -142,7 +266,13 @@
         "category": "أدلة",
         "difficulty": "مبتدئ",
         "description": "قبل أن تتعلم أي زر تضغطه، تعلم كيف تفكر. جولة مفاهيمية في مخطط عُقد ComfyUI بوصفه خط إنتاج مقروءًا.",
-        "tags": ["comfyui", "عُقد", "مفاهيم", "مبتدئ", "دليل"]
+        "tags": [
+          "comfyui",
+          "عُقد",
+          "مفاهيم",
+          "مبتدئ",
+          "دليل"
+        ]
       },
       "title": "The Node Graph, Explained: A Mental Model for ComfyUI",
       "type": "article",
@@ -153,7 +283,13 @@
       "difficulty": "Beginner",
       "rating": 4.8,
       "description": "Before you learn which button to press, learn how to think. A conceptual walkthrough of ComfyUI's node graph as a readable pipeline.",
-      "tags": ["comfyui", "nodes", "concepts", "beginner", "guide"],
+      "tags": [
+        "comfyui",
+        "nodes",
+        "concepts",
+        "beginner",
+        "guide"
+      ],
       "cover": 7,
       "featured": true
     },
@@ -164,7 +300,13 @@
         "category": "أدلة",
         "difficulty": "متوسط",
         "description": "جيلان من النماذج مفتوحة المصدر، ومقايضتان مختلفتان تمامًا. دليل عملي للاختيار بين FLUX.1 وSDXL بناءً على الأجهزة وسير العمل.",
-        "tags": ["flux", "sdxl", "نماذج", "مقارنة", "دليل"]
+        "tags": [
+          "flux",
+          "sdxl",
+          "نماذج",
+          "مقارنة",
+          "دليل"
+        ]
       },
       "title": "FLUX.1 vs SDXL: Choosing the Right Checkpoint",
       "type": "article",
@@ -175,7 +317,13 @@
       "difficulty": "Intermediate",
       "rating": 4.8,
       "description": "Two generations of open models, two very different trade-offs. A practical guide to choosing between FLUX.1 and SDXL based on hardware and workflow.",
-      "tags": ["flux", "sdxl", "models", "comparison", "guide"],
+      "tags": [
+        "flux",
+        "sdxl",
+        "models",
+        "comparison",
+        "guide"
+      ],
       "cover": 8,
       "featured": true
     }

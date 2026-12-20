@@ -1,0 +1,210 @@
+{
+  "id": "prompt-to-social-post",
+  "ar": {
+    "name": "من البرومبت إلى منشور سوشيال ميديا",
+    "category": "مبتدئ",
+    "difficulty": "مبتدئ",
+    "description": "سير عمل ComfyUI كامل للمبتدئين: من كتابة البرومبت وتوليد صورة عمودية، لرفع دقتها وتصديرها جاهزة للنشر على السوشيال ميديا.",
+    "steps": [
+      {
+        "title": "حمّل نقطة التحقق",
+        "description": "اختر موديل SDXL في عقدة CheckpointLoaderSimple. هتوفر لك النموذج وCLIP وVAE، وهي أساس كل اللي جاي."
+      },
+      {
+        "title": "اكتب البرومبت",
+        "description": "اكتب وصف الصورة في عقدة CLIPTextEncode الإيجابية، وحط في السلبية ما لا تريده مثل: ضبابي، علامة مائية، نص. اترك مساحة فارغة في التكوين لو هتضيف عنوانًا بعد النشر."
+      },
+      {
+        "title": "اضبط المقاس العمودي",
+        "description": "في عقدة EmptyLatentImage اضبط العرض 832 والارتفاع 1216 عشان تحصل على صورة عمودية مناسبة للمنشورات والريلز."
+      },
+      {
+        "title": "ولّد الصورة",
+        "description": "في KSampler ابدأ بـ 30 خطوة وCFG 5 وسامبلر dpmpp_2m، وغيّر البذرة (seed) لحد ما توصل لتركيبة تعجبك."
+      },
+      {
+        "title": "ارفع الدقة وحسّن",
+        "description": "مرّر الصورة بعد فك ترميز VAE على عقدة رفع دقة (Upscale) عشان تكبّرها وتوضح التفاصيل قبل النشر، خصوصًا لو هتتعرض على شاشات كبيرة."
+      },
+      {
+        "title": "احفظ وصدّر للنشر",
+        "description": "احفظ النتيجة من عقدة SaveImage بصيغة PNG، وبعدين صدّر نسخة JPG خفيفة للنشر. احفظ ملف سير العمل نفسه عشان تقدر تعيد توليد نفس الأسلوب لأي منشور جاي."
+      }
+    ],
+    "tags": [
+      "comfyui",
+      "مبتدئ",
+      "سوشيال ميديا",
+      "منشور"
+    ]
+  },
+  "name": "From Prompt to Social Media Post",
+  "type": "workflow",
+  "category": "Beginner",
+  "difficulty": "Beginner",
+  "estimatedTime": "10 min",
+  "cover": 5,
+  "featured": true,
+  "description": "A complete beginner ComfyUI workflow: from writing the prompt and generating a vertical image, to upscaling it and exporting it ready to publish on social media.",
+  "steps": [
+    {
+      "title": "Load the checkpoint",
+      "description": "Pick an SDXL model in the CheckpointLoaderSimple node. It provides the model, CLIP, and VAE that everything else builds on."
+    },
+    {
+      "title": "Write the prompt",
+      "description": "Describe the image in the positive CLIPTextEncode node, and put what you do not want in the negative, such as blurry, watermark, text. Leave empty space in the composition if you will add a title after publishing."
+    },
+    {
+      "title": "Set the vertical size",
+      "description": "In the EmptyLatentImage node set width 832 and height 1216 to get a vertical image that suits posts and reels."
+    },
+    {
+      "title": "Generate the image",
+      "description": "In KSampler start with 30 steps, CFG 5, and the dpmpp_2m sampler, and change the seed until you get a composition you like."
+    },
+    {
+      "title": "Upscale and refine",
+      "description": "Pass the VAE-decoded image through an upscale node to enlarge it and sharpen details before publishing, especially if it will be viewed on large screens."
+    },
+    {
+      "title": "Save and export for publishing",
+      "description": "Save the result from the SaveImage node as PNG, then export a light JPG copy for publishing. Save the workflow file itself so you can regenerate the same style for any future post."
+    }
+  ],
+  "requiredExtensions": [],
+  "compatibleNodes": [],
+  "compatibleModels": [
+    "sdxl-base",
+    "juggernaut-xl",
+    "dreamshaper-xl"
+  ],
+  "tags": [
+    "comfyui",
+    "beginner",
+    "social-media",
+    "post"
+  ],
+  "workflowJson": {
+    "nodes": [
+      {
+        "id": 1,
+        "type": "CheckpointLoaderSimple",
+        "title": "Load Checkpoint"
+      },
+      {
+        "id": 2,
+        "type": "CLIPTextEncode",
+        "title": "Positive Prompt"
+      },
+      {
+        "id": 3,
+        "type": "CLIPTextEncode",
+        "title": "Negative Prompt"
+      },
+      {
+        "id": 4,
+        "type": "EmptyLatentImage",
+        "title": "Vertical Latent 832x1216"
+      },
+      {
+        "id": 5,
+        "type": "KSampler",
+        "title": "KSampler"
+      },
+      {
+        "id": 6,
+        "type": "VAEDecode",
+        "title": "VAE Decode"
+      },
+      {
+        "id": 7,
+        "type": "UpscaleModelLoader",
+        "title": "Load Upscale Model"
+      },
+      {
+        "id": 8,
+        "type": "ImageUpscaleWithModel",
+        "title": "Upscale Image"
+      },
+      {
+        "id": 9,
+        "type": "SaveImage",
+        "title": "Save Image"
+      }
+    ],
+    "links": [
+      [
+        1,
+        0,
+        5,
+        0
+      ],
+      [
+        1,
+        1,
+        2,
+        0
+      ],
+      [
+        1,
+        1,
+        3,
+        0
+      ],
+      [
+        2,
+        0,
+        5,
+        1
+      ],
+      [
+        3,
+        0,
+        5,
+        2
+      ],
+      [
+        4,
+        0,
+        5,
+        3
+      ],
+      [
+        5,
+        0,
+        6,
+        0
+      ],
+      [
+        1,
+        2,
+        6,
+        1
+      ],
+      [
+        7,
+        0,
+        8,
+        0
+      ],
+      [
+        6,
+        0,
+        8,
+        1
+      ],
+      [
+        8,
+        0,
+        9,
+        0
+      ]
+    ]
+  },
+  "related": [
+    "txt2img-basic",
+    "highres-upscale",
+    "img2img-refine"
+  ]
+}

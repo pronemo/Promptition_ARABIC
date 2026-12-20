@@ -1,15 +1,170 @@
 {
   "type": "prompts",
-  "updated": "2026-07-30",
-  "count": 12,
+  "updated": "2026-12-20",
+  "count": 18,
   "items": [
+    {
+      "id": "golden-hour-portrait",
+      "ar": {
+        "name": "بورتريه الساعة الذهبية",
+        "category": "بورتريه",
+        "description": "بورتريه دافئ بإضاءة الغروب الذهبية وتوهج طبيعي على البشرة، مثالي لصور السوشيال ميديا والملفات الشخصية.",
+        "tags": [
+          "بورتريه",
+          "غروب",
+          "إضاءة طبيعية",
+          "واقعي"
+        ]
+      },
+      "name": "Golden Hour Portrait",
+      "category": "Portrait",
+      "description": "A warm portrait in golden sunset light with a natural skin glow, perfect for social media and profile photos.",
+      "tags": [
+        "portrait",
+        "golden-hour",
+        "natural-light",
+        "photorealistic"
+      ],
+      "cover": 2,
+      "featured": true
+    },
+    {
+      "id": "corporate-headshot",
+      "ar": {
+        "name": "صورة شخصية مهنية",
+        "category": "بورتريه",
+        "description": "صورة شخصية نظيفة واحترافية بخلفية محايدة وإضاءة استوديو ناعمة، مناسبة للسيرة الذاتية ولينكدإن.",
+        "tags": [
+          "بورتريه",
+          "مهني",
+          "استوديو",
+          "سيرة ذاتية"
+        ]
+      },
+      "name": "Corporate Headshot",
+      "category": "Portrait",
+      "description": "A clean, professional headshot with a neutral background and soft studio lighting, suitable for CVs and LinkedIn.",
+      "tags": [
+        "portrait",
+        "corporate",
+        "studio",
+        "headshot"
+      ],
+      "cover": 4,
+      "featured": false
+    },
+    {
+      "id": "perfume-bottle-shot",
+      "ar": {
+        "name": "لقطة زجاجة عطر فاخرة",
+        "category": "منتج",
+        "description": "لقطة إعلانية فاخرة لزجاجة عطر مع إضاءة درامية وانعكاسات زجاجية، جاهزة لحملات العطور والتجميل.",
+        "tags": [
+          "منتج",
+          "عطر",
+          "فاخر",
+          "إعلان"
+        ]
+      },
+      "name": "Luxury Perfume Bottle Shot",
+      "category": "Product",
+      "description": "A luxurious advertising shot of a perfume bottle with dramatic lighting and glass reflections, ready for fragrance and beauty campaigns.",
+      "tags": [
+        "product",
+        "perfume",
+        "luxury",
+        "advertising"
+      ],
+      "cover": 6,
+      "featured": true
+    },
+    {
+      "id": "sneaker-hero-shot",
+      "ar": {
+        "name": "لقطة حذاء رياضي بطولية",
+        "category": "منتج",
+        "description": "لقطة ديناميكية لحذاء رياضي يطفو مع حركة وطاقة، مثالية لإعلانات الأحذية ومتاجر التجارة الإلكترونية.",
+        "tags": [
+          "منتج",
+          "حذاء",
+          "رياضي",
+          "إعلان"
+        ]
+      },
+      "name": "Sneaker Hero Shot",
+      "category": "Product",
+      "description": "A dynamic floating sneaker shot full of motion and energy, ideal for shoe ads and e-commerce stores.",
+      "tags": [
+        "product",
+        "sneaker",
+        "sports",
+        "advertising"
+      ],
+      "cover": 8,
+      "featured": false
+    },
+    {
+      "id": "coffee-shop-social-post",
+      "ar": {
+        "name": "منشور مقهى للسوشيال ميديا",
+        "category": "سوشيال ميديا",
+        "description": "صورة عمودية دافئة لفنجان قهوة في مقهى مريح، مصممة لمنشورات إنستغرام بنسبة 4:5.",
+        "tags": [
+          "سوشيال ميديا",
+          "قهوة",
+          "مقهى",
+          "إنستغرام"
+        ]
+      },
+      "name": "Coffee Shop Social Post",
+      "category": "Social Media",
+      "description": "A warm vertical photo of a coffee cup in a cozy cafe, designed for 4:5 Instagram posts.",
+      "tags": [
+        "social-media",
+        "coffee",
+        "cafe",
+        "instagram"
+      ],
+      "cover": 9,
+      "featured": true
+    },
+    {
+      "id": "travel-reel-cover",
+      "ar": {
+        "name": "غلاف ريل سفر",
+        "category": "سوشيال ميديا",
+        "description": "صورة عمودية 9:16 لمنظر سفر مبهر، مصممة كغلاف لريلز إنستغرام وتيك توك مع مساحة للعنوان.",
+        "tags": [
+          "سوشيال ميديا",
+          "سفر",
+          "ريل",
+          "طبيعة"
+        ]
+      },
+      "name": "Travel Reel Cover",
+      "category": "Social Media",
+      "description": "A vertical 9:16 shot of a stunning travel view, designed as an Instagram and TikTok reel cover with room for a title.",
+      "tags": [
+        "social-media",
+        "travel",
+        "reel",
+        "nature"
+      ],
+      "cover": 11,
+      "featured": false
+    },
     {
       "id": "cinematic-portrait",
       "ar": {
         "name": "بورتريه شخصية سينمائي",
         "category": "بورتريه",
         "description": "بورتريه درامي بإضاءة منخفضة وإضاءة أنامورفية وتدرج لوني بين التركواز والبرتقالي للحصول على لقطات شخصيات سينمائية فورية.",
-        "tags": ["بورتريه", "سينمائي", "فيلم", "شخصية"]
+        "tags": [
+          "بورتريه",
+          "سينمائي",
+          "فيلم",
+          "شخصية"
+        ]
       },
       "name": "Cinematic Character Portrait",
       "category": "Portrait",
@@ -17,7 +172,12 @@
       "ratingsCount": 1320,
       "usedBy": "214k",
       "description": "Dramatic low-key portrait with anamorphic lighting and teal-orange grade for instant film-still character shots.",
-      "tags": ["portrait", "cinematic", "film", "character"],
+      "tags": [
+        "portrait",
+        "cinematic",
+        "film",
+        "character"
+      ],
       "cover": 1,
       "featured": true
     },
@@ -27,7 +187,12 @@
         "name": "منظر طبيعي خيالي ملحمي",
         "category": "منظر طبيعي",
         "description": "منظر طبيعي بانورامي بأسلوب الرسم المطفي مع أشعة ضوئية حجمية وأودية ضبابية وتفاصيل فنية ريشية.",
-        "tags": ["منظر طبيعي", "خيالي", "رسم مطفي", "طبيعة"]
+        "tags": [
+          "منظر طبيعي",
+          "خيالي",
+          "رسم مطفي",
+          "طبيعة"
+        ]
       },
       "name": "Epic Fantasy Landscape",
       "category": "Landscape",
@@ -35,7 +200,12 @@
       "ratingsCount": 980,
       "usedBy": "176k",
       "description": "Sweeping matte-painting landscape with volumetric god rays, misty valleys and painterly detail.",
-      "tags": ["landscape", "fantasy", "matte-painting", "nature"],
+      "tags": [
+        "landscape",
+        "fantasy",
+        "matte-painting",
+        "nature"
+      ],
       "cover": 2,
       "featured": true
     },
@@ -45,7 +215,12 @@
         "name": "شارع مدينة سايبربانك",
         "category": "خيال علمي",
         "description": "شارع سايبربانك مغمور بالنيون ليلاً مع أسفلت لامع بالمطر وضباب جوي كثيف.",
-        "tags": ["سايبربانك", "خيال علمي", "نيون", "مدينة"]
+        "tags": [
+          "سايبربانك",
+          "خيال علمي",
+          "نيون",
+          "مدينة"
+        ]
       },
       "name": "Cyberpunk City Street",
       "category": "Sci-Fi",
@@ -53,7 +228,12 @@
       "ratingsCount": 1150,
       "usedBy": "198k",
       "description": "Neon-drenched cyberpunk street at night with rain-slicked asphalt and dense atmospheric haze.",
-      "tags": ["cyberpunk", "sci-fi", "neon", "city"],
+      "tags": [
+        "cyberpunk",
+        "sci-fi",
+        "neon",
+        "city"
+      ],
       "cover": 3,
       "featured": false
     },
@@ -63,7 +243,12 @@
         "name": "تصوير طعام تحريري",
         "category": "طعام",
         "description": "لقطة طعام استوديو نظيفة وشهية مع ضوء نافذة ناعم ولمسات تنسيق تجاري.",
-        "tags": ["طعام", "تحريري", "استوديو", "تجاري"]
+        "tags": [
+          "طعام",
+          "تحريري",
+          "استوديو",
+          "تجاري"
+        ]
       },
       "name": "Editorial Food Photography",
       "category": "Food",
@@ -71,7 +256,12 @@
       "ratingsCount": 740,
       "usedBy": "92k",
       "description": "Clean, appetizing studio food shot with soft window light and commercial styling cues.",
-      "tags": ["food", "editorial", "studio", "commercial"],
+      "tags": [
+        "food",
+        "editorial",
+        "studio",
+        "commercial"
+      ],
       "cover": 4,
       "featured": false
     },
@@ -81,7 +271,12 @@
         "name": "لقطة منتج بسيطة",
         "category": "منتج",
         "description": "تصيير منتج في الاستوديو على خلفية متدرجة سلسة مع انعكاسات حادة ولمسة نهائية تجارية.",
-        "tags": ["منتج", "استوديو", "تجاري", "بسيط"]
+        "tags": [
+          "منتج",
+          "استوديو",
+          "تجاري",
+          "بسيط"
+        ]
       },
       "name": "Minimalist Product Shot",
       "category": "Product",
@@ -89,7 +284,12 @@
       "ratingsCount": 690,
       "usedBy": "110k",
       "description": "Studio product render on a seamless gradient backdrop with crisp reflections and commercial polish.",
-      "tags": ["product", "studio", "commercial", "minimal"],
+      "tags": [
+        "product",
+        "studio",
+        "commercial",
+        "minimal"
+      ],
       "cover": 5,
       "featured": false
     },
@@ -99,7 +299,12 @@
         "name": "رسم أنمي مفصّل",
         "category": "أنمي",
         "description": "رسم أنمي غني بخطوط نظيفة وتظليل خلوي وخلفية جوية نابضة بالحياة.",
-        "tags": ["أنمي", "رسم توضيحي", "تظليل خلوي", "شخصية"]
+        "tags": [
+          "أنمي",
+          "رسم توضيحي",
+          "تظليل خلوي",
+          "شخصية"
+        ]
       },
       "name": "Detailed Anime Illustration",
       "category": "Anime",
@@ -107,7 +312,12 @@
       "ratingsCount": 1405,
       "usedBy": "230k",
       "description": "Rich anime illustration with clean line art, cel shading and a vibrant atmospheric background.",
-      "tags": ["anime", "illustration", "cel-shading", "character"],
+      "tags": [
+        "anime",
+        "illustration",
+        "cel-shading",
+        "character"
+      ],
       "cover": 6,
       "featured": true
     },
@@ -117,7 +327,12 @@
         "name": "بورتريه واقعي فائق",
         "category": "تصوير",
         "description": "صورة شخصية احترافية بإضاءة طبيعية مع نسيج جلد واقعي وعمق ميدان ضحل مقنع.",
-        "tags": ["واقعي فائق", "بورتريه", "صورة شخصية", "بشرة"]
+        "tags": [
+          "واقعي فائق",
+          "بورتريه",
+          "صورة شخصية",
+          "بشرة"
+        ]
       },
       "name": "Photorealistic Headshot",
       "category": "Photography",
@@ -125,7 +340,12 @@
       "ratingsCount": 1600,
       "usedBy": "289k",
       "description": "Natural-light professional headshot with realistic skin texture and believable shallow depth of field.",
-      "tags": ["photoreal", "portrait", "headshot", "skin"],
+      "tags": [
+        "photoreal",
+        "portrait",
+        "headshot",
+        "skin"
+      ],
       "cover": 7,
       "featured": true
     },
@@ -135,7 +355,12 @@
         "name": "فن تجريدي سائل",
         "category": "تجريدي",
         "description": "تكوين تجريدي بحبر سائل وأوراق ذهبية مع أشكال انسيابية أنيقة وملمس غني.",
-        "tags": ["تجريدي", "سائل", "فني", "ملمس"]
+        "tags": [
+          "تجريدي",
+          "سائل",
+          "فني",
+          "ملمس"
+        ]
       },
       "name": "Fluid Abstract Art",
       "category": "Abstract",
@@ -143,7 +368,12 @@
       "ratingsCount": 420,
       "usedBy": "58k",
       "description": "Liquid ink and gold-leaf abstract composition with elegant flowing forms and rich texture.",
-      "tags": ["abstract", "fluid", "artistic", "texture"],
+      "tags": [
+        "abstract",
+        "fluid",
+        "artistic",
+        "texture"
+      ],
       "cover": 8,
       "featured": false
     },
@@ -153,7 +383,12 @@
         "name": "تصيير معماري",
         "category": "عمارة",
         "description": "تصيير معماري خارجي واقعي في الساعة الذهبية بهندسة حديثة نظيفة ومناظر طبيعية خضراء.",
-        "tags": ["عمارة", "واجهات خارجية", "حديث", "ساعة ذهبية"]
+        "tags": [
+          "عمارة",
+          "واجهات خارجية",
+          "حديث",
+          "ساعة ذهبية"
+        ]
       },
       "name": "Architectural Visualization",
       "category": "Architecture",
@@ -161,7 +396,12 @@
       "ratingsCount": 510,
       "usedBy": "76k",
       "description": "Photorealistic exterior architecture render at golden hour with clean modern geometry and lush landscaping.",
-      "tags": ["architecture", "exterior", "modern", "golden-hour"],
+      "tags": [
+        "architecture",
+        "exterior",
+        "modern",
+        "golden-hour"
+      ],
       "cover": 9,
       "featured": false
     },
@@ -171,7 +411,12 @@
         "name": "تصوير الحياة البرية",
         "category": "طبيعة",
         "description": "لقطة حياة برية بعدسة تليفوتوغرافي مع منظور مضغوط وموطن طبيعي وتركيز حاد على العينين.",
-        "tags": ["حياة برية", "طبيعة", "تليفوتوغرافي", "حيوانات"]
+        "tags": [
+          "حياة برية",
+          "طبيعة",
+          "تليفوتوغرافي",
+          "حيوانات"
+        ]
       },
       "name": "Wildlife Photography",
       "category": "Nature",
@@ -179,7 +424,12 @@
       "ratingsCount": 680,
       "usedBy": "84k",
       "description": "Telephoto wildlife shot with compressed perspective, natural habitat and razor-sharp eye focus.",
-      "tags": ["wildlife", "nature", "telephoto", "animals"],
+      "tags": [
+        "wildlife",
+        "nature",
+        "telephoto",
+        "animals"
+      ],
       "cover": 10,
       "featured": false
     },
@@ -189,7 +439,13 @@
         "name": "رجعية الثمانينيات سينثويف",
         "category": "ستايل",
         "description": "سينثويف رجعي مستقبلي مع تدرجات كروم وشمس رجعية متوهجة. مثالي للملصقات وأغلفة الألبومات وأجواء فابروويف.",
-        "tags": ["رجعي", "80s", "synthwave", "vaporwave", "ملصق"]
+        "tags": [
+          "رجعي",
+          "80s",
+          "synthwave",
+          "vaporwave",
+          "ملصق"
+        ]
       },
       "name": "Retro 80s Synthwave",
       "category": "Style",
@@ -197,7 +453,12 @@
       "ratingsCount": 590,
       "usedBy": "130k",
       "description": "Synthwave retro-futurism with chrome gradients, checkerboard floors and a glowing retro sun.",
-      "tags": ["retro", "80s", "synthwave", "vaporwave"],
+      "tags": [
+        "retro",
+        "80s",
+        "synthwave",
+        "vaporwave"
+      ],
       "cover": 11,
       "featured": false
     },
@@ -207,7 +468,12 @@
         "name": "فن مفاهيمي فانتازيا داكنة",
         "category": "فن مفاهيمي",
         "description": "رسم مفاهيمي لفانتازيا داكنة بجوّ حالم مع إضاءة حافة درامية وتفاصيل معمارية معقدة.",
-        "tags": ["فن مفاهيمي", "فانتازيا", "داكن", "رسم"]
+        "tags": [
+          "فن مفاهيمي",
+          "فانتازيا",
+          "داكن",
+          "رسم"
+        ]
       },
       "name": "Dark Fantasy Concept Art",
       "category": "Concept Art",
@@ -215,7 +481,12 @@
       "ratingsCount": 830,
       "usedBy": "145k",
       "description": "Moody dark-fantasy concept painting with dramatic rim lighting and intricate architectural detail.",
-      "tags": ["concept-art", "fantasy", "dark", "painting"],
+      "tags": [
+        "concept-art",
+        "fantasy",
+        "dark",
+        "painting"
+      ],
       "cover": 12,
       "featured": false
     }

@@ -1,0 +1,70 @@
+{
+  "id": "coffee-shop-social-post",
+  "ar": {
+    "name": "منشور مقهى للسوشيال ميديا",
+    "category": "سوشيال ميديا",
+    "description": "صورة عمودية دافئة لفنجان قهوة في مقهى مريح، مصممة لمنشورات إنستغرام بنسبة 4:5.",
+    "positive": "تصوير سوشيال ميديا عمودي، فنجان لاتيه بفن رغوة على شكل قلب على طاولة خشبية في مقهى مريح، ضوء نافذة صباحي ناعم، كرواسون بجانب الفنجان، أجواء دافئة، عمق ميداني ضحل، تكوين يترك مساحة فارغة بالأعلى للنص، واقعي، ألوان غنية",
+    "negative": "ضبابي، جودة منخفضة، تشوه، أيدي مشوهة، أصابع زائدة، علامة مائية، نص، شعار، إضاءة باردة، طاولة فوضوية، قهوة مسكوبة",
+    "settings": {
+      "width": 832,
+      "height": 1040,
+      "steps": 30,
+      "cfg": 5.0,
+      "sampler": "dpmpp_2m",
+      "model": "SDXL",
+      "aspect": "4:5"
+    },
+    "tags": [
+      "سوشيال ميديا",
+      "قهوة",
+      "مقهى",
+      "إنستغرام"
+    ],
+    "examples": [
+      {
+        "title": "قهوة عربية",
+        "positive": "فنجان قهوة عربية على صينية نحاسية، تمر بجانبه، إضاءة دافئة، تصوير عمودي للسوشيال ميديا"
+      }
+    ]
+  },
+  "name": "Coffee Shop Social Post",
+  "type": "prompt",
+  "category": "Social Media",
+  "cover": 9,
+  "featured": true,
+  "description": "A warm vertical photo of a coffee cup in a cozy cafe, designed for 4:5 Instagram posts.",
+  "positive": "vertical social media photography, latte cup with heart latte art on a wooden table in a cozy cafe, soft morning window light, croissant beside the cup, warm atmosphere, shallow depth of field, composition with empty space at the top for text, photorealistic, rich colors",
+  "negative": "blurry, low quality, deformed, distorted hands, extra fingers, watermark, text, logo, cold lighting, messy table, spilled coffee",
+  "settings": {
+    "width": 832,
+    "height": 1040,
+    "steps": 30,
+    "cfg": 5.0,
+    "sampler": "dpmpp_2m",
+    "model": "SDXL",
+    "aspect": "4:5"
+  },
+  "tags": [
+    "social-media",
+    "coffee",
+    "cafe",
+    "instagram"
+  ],
+  "compatibleModels": [
+    "sdxl-base",
+    "juggernaut-xl",
+    "dreamshaper-xl"
+  ],
+  "examples": [
+    {
+      "title": "Arabic coffee",
+      "positive": "cup of Arabic coffee on a brass tray with dates beside it, warm lighting, vertical social media photography"
+    }
+  ],
+  "related": [
+    "food-photography",
+    "travel-reel-cover",
+    "product-shot"
+  ]
+}

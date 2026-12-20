@@ -1,0 +1,70 @@
+{
+  "id": "sneaker-hero-shot",
+  "ar": {
+    "name": "لقطة حذاء رياضي بطولية",
+    "category": "منتج",
+    "description": "لقطة ديناميكية لحذاء رياضي يطفو مع حركة وطاقة، مثالية لإعلانات الأحذية ومتاجر التجارة الإلكترونية.",
+    "positive": "تصوير منتجات ديناميكي، حذاء رياضي أبيض وأحمر يطفو في الهواء بزاوية بطولية، رشات ماء وحركة حوله، إضاءة استوديو قوية، خلفية ملونة جريئة متدرجة، ظل ناعم بالأسفل، أسلوب إعلان أحذية رياضية، حدة فائقة، 8k",
+    "negative": "ضبابي، جودة منخفضة، تشوه، أيدي مشوهة، أصابع زائدة، علامة مائية، نص، شعار، حذاء مشوه، أربطة متشابكة، إضاءة باهتة، خلفية مملة",
+    "settings": {
+      "width": 1216,
+      "height": 832,
+      "steps": 32,
+      "cfg": 5.0,
+      "sampler": "dpmpp_2m",
+      "model": "SDXL",
+      "aspect": "3:2"
+    },
+    "tags": [
+      "منتج",
+      "حذاء",
+      "رياضي",
+      "إعلان"
+    ],
+    "examples": [
+      {
+        "title": "حذاء على خلفية نيون",
+        "positive": "حذاء رياضي أسود يطفو أمام خلفية نيون زرقاء، إضاءة حافة قوية، أسلوب إعلان مستقبلي، حدة فائقة"
+      }
+    ]
+  },
+  "name": "Sneaker Hero Shot",
+  "type": "prompt",
+  "category": "Product",
+  "cover": 8,
+  "featured": false,
+  "description": "A dynamic floating sneaker shot full of motion and energy, ideal for shoe ads and e-commerce stores.",
+  "positive": "dynamic product photography, white and red sneaker floating in the air at a heroic angle, water splashes and motion around it, strong studio lighting, bold colorful gradient background, soft shadow beneath, athletic shoe advertising style, ultra sharp, 8k",
+  "negative": "blurry, low quality, deformed, distorted hands, extra fingers, watermark, text, logo, deformed shoe, tangled laces, dull lighting, boring background",
+  "settings": {
+    "width": 1216,
+    "height": 832,
+    "steps": 32,
+    "cfg": 5.0,
+    "sampler": "dpmpp_2m",
+    "model": "SDXL",
+    "aspect": "3:2"
+  },
+  "tags": [
+    "product",
+    "sneaker",
+    "sports",
+    "advertising"
+  ],
+  "compatibleModels": [
+    "sdxl-base",
+    "juggernaut-xl",
+    "dreamshaper-xl"
+  ],
+  "examples": [
+    {
+      "title": "Neon sneaker",
+      "positive": "black sneaker floating in front of a blue neon background, strong rim lighting, futuristic ad style, ultra sharp"
+    }
+  ],
+  "related": [
+    "product-shot",
+    "perfume-bottle-shot",
+    "abstract-art"
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "id": "choose-first-image-model",
+  "ar": {
+    "title": "إزاي تختار أول موديل لتوليد الصور؟",
+    "category": "أدلة",
+    "difficulty": "مبتدئ",
+    "summary": "أول موديل تختاره هيحدد تجربتك كلها في البداية: سرعة التوليد، جودة الصور، وحجم المكتبة المتاحة لك من LoRAs وأساليب. الخبر الحلو إن الاختيار أبسط مما يبدو — ابدأ من كارت الشاشة، وبعدين نوع الصور اللي عايز تعملها، وهتلاقي القرار بقى واضح.",
+    "content": [
+      {
+        "heading": "ابدأ من كارت الشاشة وذاكرة VRAM",
+        "paragraphs": [
+          "قبل ما تقارن الجودة والأسماء، بص على ذاكرة كارت الشاشة (VRAM) عندك، لأنها هي اللي هتحدد إيه اللي يقدر يشتغل أصلًا وبسرعة معقولة. موديل كبير على كارت صغير معناه انتظار طويل أو أخطاء نفاد ذاكرة، وده أسرع طريق للإحباط في أول أسبوع.",
+          "كقاعدة عملية: لو عندك 6 جيجابايت أو أقل، ابدأ بموديلات SD 1.5 الخفيفة. لو عندك 8 إلى 12 جيجابايت، فـ SDXL هو الاختيار المريح. ولو عندك 12 جيجابايت أو أكتر وعايز أعلى جودة، جرّب FLUX.1 بنسخه المضغوطة أو الكاملة حسب ذاكرتك."
+        ],
+        "list": [
+          "حتى 6 جيجابايت VRAM: موديلات SD 1.5",
+          "من 8 إلى 12 جيجابايت: SDXL ونقاط التحقق المبنية عليه",
+          "12 جيجابايت فأكثر: FLUX.1 ممكن، وSDXL مريح جدًا",
+          "من غير كارت شاشة مناسب: جرّب الخدمات السحابية أو النسخ المضغوطة"
+        ]
+      },
+      {
+        "heading": "الفرق ببساطة: SD 1.5 وSDXL وFLUX.1",
+        "paragraphs": [
+          "SD 1.5 هو الجيل الأقدم والأخف: سريع، بيشتغل على أجهزة متواضعة، وله مكتبة ضخمة من الأساليب، لكن دقته الأصلية أقل (512×512) وتفاصيله أضعف من الأجيال الأحدث. هو اختيار ممتاز للتعلم والتجربة السريعة لو جهازك محدود.",
+          "SDXL هو التوازن الأفضل لمعظم المبتدئين اليوم: دقة أصلية 1024×1024، جودة قوية، وأكبر نظام بيئي من نقاط التحقق وLoRAs. أما FLUX.1 فيقدم أفضل فهم للبرومبت وأدق تفاصيل ونصوص داخل الصورة، لكنه أثقل على الجهاز وأبطأ، ومكتبته أصغر."
+        ],
+        "list": [
+          "SD 1.5: الأسرع والأخف، جودة ودقة أقل",
+          "SDXL: التوازن الأفضل وأكبر مكتبة أساليب",
+          "FLUX.1: الأذكى في فهم البرومبت والأعلى جودة، لكنه الأثقل"
+        ]
+      },
+      {
+        "heading": "حدّد هتعمل إيه بالصور",
+        "paragraphs": [
+          "نوع الصور اللي في دماغك بيغيّر الاختيار. لو هدفك بورتريهات واقعية وصور منتجات وسوشيال ميديا، هتلاقي نقاط تحقق SDXL متخصصة جاهزة لكل غرض. ولو هدفك مشاهد معقدة فيها نصوص مقروءة أو تركيبات صعبة، FLUX.1 هيفرق معاك بوضوح.",
+          "ولو مهتم بالأنمي أو الأساليب الفنية المرسومة، فالمكتبة الأغنى موجودة حوالين SD 1.5 وSDXL. اسأل نفسك سؤالًا واحدًا: أول عشر صور عايز أعملهم شكلهم إيه؟ وإجابتك هتضيّق الاختيارات جدًا."
+        ]
+      },
+      {
+        "heading": "النظام البيئي: LoRAs والأدوات",
+        "paragraphs": [
+          "الموديل الأساسي مش كل الحكاية؛ اللي هتستخدمه كل يوم فعلًا هو ما حوله: LoRAs للأساليب والشخصيات، ونقاط تحقق مضبوطة لأغراض معينة، وسير عمل جاهز في أدوات مثل ComfyUI. كل ما كان النظام البيئي أكبر، لقيت حلولًا جاهزة أسرع.",
+          "عشان كده SDXL اختيار آمن للمبتدئ حتى لو FLUX أقوى على الورق: هتلاقي شرحًا وبرومبتات وسير عمل لكل حاجة تقريبًا. ولو لقيت LoRA أو أسلوبًا معينًا عاجبك ومتاح لموديل واحد بس، خلي التوافق ده هو العامل الحاسم."
+        ]
+      },
+      {
+        "heading": "قائمة قرار بسيطة وخطة أول أسبوع",
+        "paragraphs": [
+          "لخّص قرارك في ثلاث خطوات: شوف ذاكرة كارت الشاشة، حدّد نوع صورك، وبعدين اختر موديلًا واحدًا فقط وابدأ. أكبر غلطة للمبتدئين هي تنزيل عشرات الموديلات قبل توليد أول صورة؛ موديل واحد تتقنه أفضل من مكتبة ما تعرفش تستخدمها.",
+          "في أول أسبوع: يوم للتركيب وتوليد أول صورة، ويومين لتجربة برومبتات جاهزة وتعديلها، ويومين لفهم الإعدادات الأساسية مثل الخطوات وCFG، ويوم لتجربة LoRA واحدة، ويوم لمراجعة أفضل نتائجك وحفظ البرومبتات اللي نجحت. بعد الأسبوع ده هتعرف بنفسك لو محتاج موديل تاني ولا لأ."
+        ],
+        "list": [
+          "اختر موديلًا واحدًا يناسب جهازك وابدأ فورًا",
+          "جرّب برومبتات جاهزة قبل ما تكتب من الصفر",
+          "غيّر إعدادًا واحدًا في كل مرة عشان تفهم تأثيره",
+          "احفظ البرومبتات والإعدادات اللي عجبتك",
+          "بعد أسبوع، قرر لو محتاج موديلًا إضافيًا"
+        ]
+      }
+    ],
+    "tags": [
+      "مبتدئ",
+      "موديلات",
+      "دليل",
+      "بدء",
+      "اختيار"
+    ]
+  },
+  "title": "How to Choose Your First Image Model",
+  "type": "article",
+  "category": "Guides",
+  "author": "Promptition",
+  "published": "2026-12-20",
+  "readTime": "8 min",
+  "difficulty": "Beginner",
+  "cover": 3,
+  "featured": true,
+  "summary": "The first model you pick shapes your whole early experience: generation speed, image quality, and how many LoRAs and styles are available to you. The good news is the choice is simpler than it looks — start from your GPU, then the kind of images you want to make, and the decision becomes clear.",
+  "content": [
+    {
+      "heading": "Start from your GPU and VRAM",
+      "paragraphs": [
+        "Before comparing quality and brand names, look at your graphics card memory (VRAM), because it decides what can run at all and at a reasonable speed. A large model on a small card means long waits or out-of-memory errors, which is the fastest route to frustration in your first week.",
+        "As a practical rule: with 6 GB or less, start with lightweight SD 1.5 models. With 8 to 12 GB, SDXL is the comfortable choice. With 12 GB or more and a taste for top quality, try FLUX.1 in its quantized or full versions depending on your memory."
+      ],
+      "list": [
+        "Up to 6 GB VRAM: SD 1.5 models",
+        "8 to 12 GB: SDXL and checkpoints built on it",
+        "12 GB and up: FLUX.1 is possible, SDXL is very comfortable",
+        "No suitable GPU: try cloud services or quantized builds"
+      ]
+    },
+    {
+      "heading": "The difference in plain terms: SD 1.5, SDXL, and FLUX.1",
+      "paragraphs": [
+        "SD 1.5 is the older, lighter generation: fast, runs on modest hardware, and has a huge library of styles, but its native resolution is lower (512x512) and its detail is weaker than newer generations. It is a great choice for learning and quick experiments if your hardware is limited.",
+        "SDXL is the best balance for most beginners today: native 1024x1024 resolution, strong quality, and the largest ecosystem of checkpoints and LoRAs. FLUX.1 offers the best prompt understanding, the finest detail, and readable text inside images, but it is heavier on hardware, slower, and has a smaller library."
+      ],
+      "list": [
+        "SD 1.5: fastest and lightest, lower quality and resolution",
+        "SDXL: best balance and the largest style library",
+        "FLUX.1: smartest prompt understanding and top quality, but the heaviest"
+      ]
+    },
+    {
+      "heading": "Decide what you want to make",
+      "paragraphs": [
+        "The kind of images in your head changes the choice. If your goal is realistic portraits, product shots, and social media content, you will find specialized SDXL checkpoints ready for each purpose. If your goal is complex scenes with readable text or tricky compositions, FLUX.1 will make a clear difference.",
+        "And if you care about anime or painted art styles, the richest library sits around SD 1.5 and SDXL. Ask yourself one question: what do the first ten images I want to make look like? Your answer will narrow the options a lot."
+      ]
+    },
+    {
+      "heading": "The ecosystem: LoRAs and tools",
+      "paragraphs": [
+        "The base model is not the whole story; what you will actually use every day is everything around it: LoRAs for styles and characters, fine-tuned checkpoints for specific purposes, and ready-made workflows in tools like ComfyUI. The bigger the ecosystem, the faster you find ready solutions.",
+        "That is why SDXL is a safe beginner choice even if FLUX is stronger on paper: you will find tutorials, prompts, and workflows for almost everything. And if a specific LoRA or style you love only exists for one model, let that compatibility be the deciding factor."
+      ]
+    },
+    {
+      "heading": "A simple decision checklist and your first week",
+      "paragraphs": [
+        "Summarize your decision in three steps: check your GPU memory, decide your image type, then pick exactly one model and start. The biggest beginner mistake is downloading dozens of models before generating a single image; one model you master beats a library you cannot use.",
+        "In your first week: one day to install and generate your first image, two days trying ready-made prompts and tweaking them, two days understanding basic settings like steps and CFG, one day trying a single LoRA, and one day reviewing your best results and saving the prompts that worked. After that week you will know for yourself whether you need a second model."
+      ],
+      "list": [
+        "Pick one model that fits your hardware and start immediately",
+        "Try ready-made prompts before writing from scratch",
+        "Change one setting at a time so you understand its effect",
+        "Save the prompts and settings you liked",
+        "After a week, decide if you need an additional model"
+      ]
+    }
+  ],
+  "tags": [
+    "beginner",
+    "models",
+    "guide",
+    "getting-started",
+    "choosing"
+  ],
+  "related": [
+    "flux-vs-sdxl",
+    "flux-on-8gb",
+    "start-here-learning-path"
+  ]
+}

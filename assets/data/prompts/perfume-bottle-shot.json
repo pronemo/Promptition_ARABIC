@@ -1,0 +1,70 @@
+{
+  "id": "perfume-bottle-shot",
+  "ar": {
+    "name": "لقطة زجاجة عطر فاخرة",
+    "category": "منتج",
+    "description": "لقطة إعلانية فاخرة لزجاجة عطر مع إضاءة درامية وانعكاسات زجاجية، جاهزة لحملات العطور والتجميل.",
+    "positive": "تصوير منتجات فاخر، زجاجة عطر زجاجية أنيقة بسائل ذهبي على سطح رخامي داكن، إضاءة جانبية درامية، انعكاسات وبريق على الزجاج، بتلات ورد متناثرة بخفة، خلفية داكنة متدرجة، أسلوب إعلان عطور، تفاصيل فائقة، 8k",
+    "negative": "ضبابي، جودة منخفضة، تشوه، أيدي مشوهة، أصابع زائدة، علامة مائية، نص، شعار، خلفية مزدحمة، إضاءة مسطحة، زجاج باهت، ملصق غير مقروء",
+    "settings": {
+      "width": 1024,
+      "height": 1024,
+      "steps": 32,
+      "cfg": 5.0,
+      "sampler": "dpmpp_2m",
+      "model": "SDXL",
+      "aspect": "1:1"
+    },
+    "tags": [
+      "منتج",
+      "عطر",
+      "فاخر",
+      "إعلان"
+    ],
+    "examples": [
+      {
+        "title": "عطر على رمل",
+        "positive": "زجاجة عطر زجاجية على رمل ذهبي عند الغروب، إضاءة دافئة، انعكاسات ناعمة، إعلان فاخر"
+      }
+    ]
+  },
+  "name": "Luxury Perfume Bottle Shot",
+  "type": "prompt",
+  "category": "Product",
+  "cover": 6,
+  "featured": true,
+  "description": "A luxurious advertising shot of a perfume bottle with dramatic lighting and glass reflections, ready for fragrance and beauty campaigns.",
+  "positive": "luxury product photography, elegant glass perfume bottle with golden liquid on a dark marble surface, dramatic side lighting, reflections and sparkle on glass, lightly scattered rose petals, dark gradient background, fragrance advertising style, ultra detailed, 8k",
+  "negative": "blurry, low quality, deformed, distorted hands, extra fingers, watermark, text, logo, cluttered background, flat lighting, dull glass, unreadable label",
+  "settings": {
+    "width": 1024,
+    "height": 1024,
+    "steps": 32,
+    "cfg": 5.0,
+    "sampler": "dpmpp_2m",
+    "model": "SDXL",
+    "aspect": "1:1"
+  },
+  "tags": [
+    "product",
+    "perfume",
+    "luxury",
+    "advertising"
+  ],
+  "compatibleModels": [
+    "sdxl-base",
+    "juggernaut-xl",
+    "dreamshaper-xl"
+  ],
+  "examples": [
+    {
+      "title": "Perfume on sand",
+      "positive": "glass perfume bottle on golden sand at sunset, warm lighting, soft reflections, luxury advertisement"
+    }
+  ],
+  "related": [
+    "product-shot",
+    "sneaker-hero-shot",
+    "food-photography"
+  ]
+}

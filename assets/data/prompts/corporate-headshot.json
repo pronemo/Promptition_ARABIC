@@ -1,0 +1,70 @@
+{
+  "id": "corporate-headshot",
+  "ar": {
+    "name": "صورة شخصية مهنية",
+    "category": "بورتريه",
+    "description": "صورة شخصية نظيفة واحترافية بخلفية محايدة وإضاءة استوديو ناعمة، مناسبة للسيرة الذاتية ولينكدإن.",
+    "positive": "صورة شخصية مهنية لرجل أعمال يرتدي بدلة كحلية، ابتسامة واثقة هادئة، خلفية رمادية فاتحة بسيطة، إضاءة استوديو ناعمة ومتوازنة، تكوين من الصدر لأعلى، عدسة 85مم، تفاصيل بشرة طبيعية، تصوير شركات احترافي، حدة فائقة",
+    "negative": "ضبابي، جودة منخفضة، تشوه، أيدي مشوهة، أصابع زائدة، علامة مائية، نص، شعار، خلفية مزدحمة، ملابس غير رسمية، تعبير مبالغ فيه",
+    "settings": {
+      "width": 832,
+      "height": 1040,
+      "steps": 30,
+      "cfg": 5.0,
+      "sampler": "dpmpp_2m",
+      "model": "SDXL",
+      "aspect": "4:5"
+    },
+    "tags": [
+      "بورتريه",
+      "مهني",
+      "استوديو",
+      "سيرة ذاتية"
+    ],
+    "examples": [
+      {
+        "title": "صورة مهنية لامرأة",
+        "positive": "صورة شخصية مهنية لامرأة ترتدي بليزر أسود، خلفية بيضاء بسيطة، إضاءة استوديو ناعمة، ابتسامة واثقة، احترافي"
+      }
+    ]
+  },
+  "name": "Corporate Headshot",
+  "type": "prompt",
+  "category": "Portrait",
+  "cover": 4,
+  "featured": false,
+  "description": "A clean, professional headshot with a neutral background and soft studio lighting, suitable for CVs and LinkedIn.",
+  "positive": "professional corporate headshot of a businessman in a navy suit, calm confident smile, plain light gray background, soft balanced studio lighting, chest-up composition, 85mm lens, natural skin texture, professional corporate photography, ultra sharp",
+  "negative": "blurry, low quality, deformed, distorted hands, extra fingers, watermark, text, logo, busy background, casual clothes, exaggerated expression",
+  "settings": {
+    "width": 832,
+    "height": 1040,
+    "steps": 30,
+    "cfg": 5.0,
+    "sampler": "dpmpp_2m",
+    "model": "SDXL",
+    "aspect": "4:5"
+  },
+  "tags": [
+    "portrait",
+    "corporate",
+    "studio",
+    "headshot"
+  ],
+  "compatibleModels": [
+    "sdxl-base",
+    "juggernaut-xl",
+    "dreamshaper-xl"
+  ],
+  "examples": [
+    {
+      "title": "Professional woman",
+      "positive": "professional headshot of a woman in a black blazer, plain white background, soft studio lighting, confident smile, corporate photography"
+    }
+  ],
+  "related": [
+    "photorealistic-portrait",
+    "golden-hour-portrait",
+    "cinematic-portrait"
+  ]
+}

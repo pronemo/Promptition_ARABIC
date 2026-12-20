@@ -1,0 +1,140 @@
+{
+  "id": "start-here-learning-path",
+  "ar": {
+    "title": "ابدأ هنا: مسار تعلّم للمبتدئ",
+    "category": "أدلة",
+    "difficulty": "مبتدئ",
+    "summary": "المكتبة فيها تسع مجموعات، وده ممكن يبقى مربك في البداية. المسار ده بيرتب لك الطريق: موديل واحد، برومبت جاهز، أول سير عمل، وبعدين الأساليب والقراءة المتعمقة — كل خطوة بعناصر حقيقية من المكتبة تقدر تفتحها وتجربها فورًا.",
+    "content": [
+      {
+        "heading": "الخطوة الأولى: اختر موديلًا واحدًا وابدأ",
+        "paragraphs": [
+          "ابدأ من مجموعة النماذج، واختر موديلًا واحدًا يناسب كارت الشاشة عندك. لو محتار، اقرأ مقال «إزاي تختار أول موديل لتوليد الصور؟» الأول، وبعدين بص على SDXL Base كاختيار متوازن أو FLUX.1 dev لو جهازك قوي وعايز أعلى جودة.",
+          "ما تنزّلش مكتبة كاملة في أول يوم. موديل واحد يكفي تمامًا لأسابيع من التعلم، وكل اللي هتتعلمه عليه هيتنقل معاك لأي موديل تاني بعد كده."
+        ],
+        "list": [
+          "اقرأ: إزاي تختار أول موديل لتوليد الصور؟",
+          "جرّب: SDXL Base للتوازن، أو FLUX.1 dev للجودة القصوى",
+          "قارن بعمق لاحقًا في مقال: FLUX.1 ضد SDXL"
+        ]
+      },
+      {
+        "heading": "انسخ برومبتًا جاهزًا وعدّله",
+        "paragraphs": [
+          "أسرع طريقة تفهم بيها البرومبتات هي إنك تبدأ من برومبت ناجح وتغيّر فيه حاجة واحدة كل مرة. من مجموعة البرومبتات، جرّب «بورتريه واقعي فائق» لو مهتم بالأشخاص، أو «لقطة منتج بسيطة» لو هدفك منتجات وإعلانات، وانسخ البرومبت والإعدادات زي ما هي أول مرة.",
+          "بعد أول نتيجة، ابدأ اللعب: غيّر الإضاءة، أو الخلفية، أو الأسلوب، ولاحظ إزاي الصورة بتتغير. كده هتتعلم لغة البرومبتات بالممارسة بدل الحفظ، وهتبني ذوقك الخاص بسرعة."
+        ],
+        "list": [
+          "للأشخاص: بورتريه واقعي فائق وبورتريه شخصية سينمائي",
+          "للمنتجات: لقطة منتج بسيطة",
+          "غيّر عنصرًا واحدًا في كل تجربة وسجّل النتيجة"
+        ]
+      },
+      {
+        "heading": "شغّل أول سير عمل في ComfyUI",
+        "paragraphs": [
+          "لما تبقى مرتاح مع البرومبتات، انتقل لمجموعة سير العمل وابدأ بـ «نص إلى صورة (أساسي)»: هو الرسم البياني الأبسط في ComfyUI، وبيوريك العُقد الأساسية اللي كل سير عمل تاني بيتبني عليها. لو ComfyUI نفسه جديد عليك، اقرأ درس «ComfyUI للمبتدئين المطلقين» قبله.",
+          "شغّل سير العمل زي ما هو الأول، وبعدين جرّب تغيير البرومبت والدقة وعدد الخطوات. فهمك للعُقد الأساسية دي هو مفتاح كل حاجة متقدمة بعد كده، من رفع الدقة لحد التحكم في الوضعيات."
+        ]
+      },
+      {
+        "heading": "أضف LoRA أو أسلوبًا",
+        "paragraphs": [
+          "بعد ما الأساسيات تبقى ثابتة، زور مجموعتي LoRAs والأنماط عشان توسّع ذوقك البصري. LoRA واحدة بأسلوب يعجبك ممكن تغيّر شكل صورك بالكامل من غير ما تغيّر الموديل الأساسي، وده أرخص وأسرع طريق للتجديد.",
+          "جرّب LoRA واحدة في المرة، وابدأ بقوة متوسطة وبعدين زوّد أو قلّل. وسجّل التركيبات اللي عجبتك: الموديل + LoRA + البرومبت، عشان تقدر ترجع لها في أي وقت."
+        ]
+      },
+      {
+        "heading": "اقرأ وتدرّب: الدروس والمقالات",
+        "paragraphs": [
+          "أخيرًا، خلي القراءة عادة أسبوعية من مجموعتي الدروس والمقالات. ابدأ بـ «الدليل العملي لهندسة البرومبتات» عشان تكتب برومبتات أقوى، وبعدين «معلمات SDXL مشروحة» عشان تفهم الخطوات وCFG والسامبلرات بعمق.",
+          "المسار مش سباق؛ كل خطوة فيه ممكن تاخد أيام من اللعب والتجربة. المهم إنك دايمًا عارف الخطوة الجاية: موديل، برومبت، سير عمل، أسلوب، وبعدين تعمّق. وكل ما تخلص جولة، ارجع وابدأ جولة جديدة بمستوى أعلى."
+        ],
+        "list": [
+          "الدليل العملي لهندسة البرومبتات",
+          "معلمات SDXL مشروحة: عدد الخطوات وCFG والسامبلرات",
+          "مخطط العُقد، مشروحًا: نموذج ذهني لـ ComfyUI"
+        ]
+      }
+    ],
+    "tags": [
+      "مبتدئ",
+      "مسار تعلم",
+      "بدء",
+      "دليل"
+    ]
+  },
+  "title": "Start Here: A Beginner Learning Path",
+  "type": "article",
+  "category": "Guides",
+  "author": "Promptition",
+  "published": "2026-12-20",
+  "readTime": "6 min",
+  "difficulty": "Beginner",
+  "cover": 1,
+  "featured": true,
+  "summary": "The library has nine collections, which can feel overwhelming at first. This path orders the route for you: one model, a ready-made prompt, your first workflow, then styles and deeper reading — every step with real items from the library you can open and try right away.",
+  "content": [
+    {
+      "heading": "Step one: pick one model and start",
+      "paragraphs": [
+        "Start in the Models collection and pick one model that fits your graphics card. If you are unsure, read \"How to Choose Your First Image Model\" first, then look at SDXL Base as a balanced choice or FLUX.1 dev if your hardware is strong and you want top quality.",
+        "Do not download a whole library on day one. One model is plenty for weeks of learning, and everything you learn on it will transfer to any other model later."
+      ],
+      "list": [
+        "Read: How to Choose Your First Image Model",
+        "Try: SDXL Base for balance, or FLUX.1 dev for maximum quality",
+        "Compare in depth later in: FLUX.1 vs SDXL"
+      ]
+    },
+    {
+      "heading": "Copy a ready-made prompt and tweak it",
+      "paragraphs": [
+        "The fastest way to understand prompts is to start from one that works and change one thing at a time. From the Prompts collection, try \"Photorealistic Headshot\" if you care about people, or \"Minimalist Product Shot\" if your goal is products and ads, and copy the prompt and settings exactly the first time.",
+        "After your first result, start playing: change the lighting, the background, or the style, and watch how the image changes. That is how you learn the language of prompts by practice instead of memorization, and build your own taste quickly."
+      ],
+      "list": [
+        "For people: Photorealistic Headshot and Cinematic Character Portrait",
+        "For products: Minimalist Product Shot",
+        "Change one element per experiment and note the result"
+      ]
+    },
+    {
+      "heading": "Run your first ComfyUI workflow",
+      "paragraphs": [
+        "Once prompts feel comfortable, move to the Workflows collection and start with \"Basic Text-to-Image\": it is the simplest ComfyUI graph, and it shows you the core nodes every other workflow builds on. If ComfyUI itself is new to you, read \"ComfyUI for Absolute Beginners\" before it.",
+        "Run the workflow as-is first, then try changing the prompt, resolution, and step count. Understanding these core nodes is the key to everything advanced later, from upscaling to pose control."
+      ]
+    },
+    {
+      "heading": "Add a LoRA or a style",
+      "paragraphs": [
+        "Once the basics are solid, visit the LoRAs and Styles collections to expand your visual taste. A single LoRA in a style you like can completely change the look of your images without changing the base model, which is the cheapest and fastest route to variety.",
+        "Try one LoRA at a time, start at medium strength, then raise or lower it. And record the combinations you liked — model plus LoRA plus prompt — so you can return to them anytime."
+      ]
+    },
+    {
+      "heading": "Read and practice: tutorials and articles",
+      "paragraphs": [
+        "Finally, make reading a weekly habit from the Tutorials and Articles collections. Start with \"The Practical Prompt Engineering Guide\" to write stronger prompts, then \"SDXL Parameters Explained\" to understand steps, CFG, and samplers in depth.",
+        "The path is not a race; each step can take days of play and experimentation. What matters is always knowing the next step: model, prompt, workflow, style, then depth. And every time you finish a round, start a new one at a higher level."
+      ],
+      "list": [
+        "The Practical Prompt Engineering Guide",
+        "SDXL Parameters Explained: Step Count, CFG & Samplers",
+        "The Node Graph, Explained: A Mental Model for ComfyUI"
+      ]
+    }
+  ],
+  "tags": [
+    "beginner",
+    "learning-path",
+    "getting-started",
+    "guide"
+  ],
+  "related": [
+    "choose-first-image-model",
+    "comfyui-beginners",
+    "prompt-engineering-guide"
+  ]
+}

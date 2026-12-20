@@ -1,0 +1,70 @@
+{
+  "id": "travel-reel-cover",
+  "ar": {
+    "name": "غلاف ريل سفر",
+    "category": "سوشيال ميديا",
+    "description": "صورة عمودية 9:16 لمنظر سفر مبهر، مصممة كغلاف لريلز إنستغرام وتيك توك مع مساحة للعنوان.",
+    "positive": "تصوير سفر عمودي 9:16، مسافر يقف على قمة جبل يطل على وادٍ أخضر وبحيرة فيروزية عند شروق الشمس، ضباب خفيف بين القمم، سماء ملونة بالألوان الوردية والذهبية، مساحة سماء واسعة بالأعلى للعنوان، تكوين سينمائي، واقعي، تفاصيل فائقة",
+    "negative": "ضبابي، جودة منخفضة، تشوه، أيدي مشوهة، أصابع زائدة، علامة مائية، نص، شعار، سماء رمادية باهتة، تكوين مزدحم، شخص مشوه",
+    "settings": {
+      "width": 768,
+      "height": 1344,
+      "steps": 30,
+      "cfg": 5.0,
+      "sampler": "dpmpp_2m",
+      "model": "SDXL",
+      "aspect": "9:16"
+    },
+    "tags": [
+      "سوشيال ميديا",
+      "سفر",
+      "ريل",
+      "طبيعة"
+    ],
+    "examples": [
+      {
+        "title": "غلاف ريل صحراوي",
+        "positive": "كثبان رملية ذهبية عند الغروب، مسافر صغير على القمة، سماء واسعة بالأعلى، تصوير عمودي 9:16"
+      }
+    ]
+  },
+  "name": "Travel Reel Cover",
+  "type": "prompt",
+  "category": "Social Media",
+  "cover": 11,
+  "featured": false,
+  "description": "A vertical 9:16 shot of a stunning travel view, designed as an Instagram and TikTok reel cover with room for a title.",
+  "positive": "vertical 9:16 travel photography, a traveler standing on a mountain peak overlooking a green valley and turquoise lake at sunrise, light mist between peaks, pink and golden sky, wide sky space at the top for a title, cinematic composition, photorealistic, ultra detailed",
+  "negative": "blurry, low quality, deformed, distorted hands, extra fingers, watermark, text, logo, dull gray sky, cluttered composition, deformed person",
+  "settings": {
+    "width": 768,
+    "height": 1344,
+    "steps": 30,
+    "cfg": 5.0,
+    "sampler": "dpmpp_2m",
+    "model": "SDXL",
+    "aspect": "9:16"
+  },
+  "tags": [
+    "social-media",
+    "travel",
+    "reel",
+    "nature"
+  ],
+  "compatibleModels": [
+    "sdxl-base",
+    "juggernaut-xl",
+    "dreamshaper-xl"
+  ],
+  "examples": [
+    {
+      "title": "Desert reel cover",
+      "positive": "golden sand dunes at sunset, small traveler on the ridge, wide sky at the top, vertical 9:16 photography"
+    }
+  ],
+  "related": [
+    "fantasy-landscape",
+    "coffee-shop-social-post",
+    "wildlife"
+  ]
+}
