@@ -212,8 +212,8 @@ export const CONFIG = {
   },
 
   social: [
-    { label: "GitHub", path: "https://github.com", icon: "i-github" },
-    { label: "Twitter", path: "https://twitter.com", icon: "i-trending" },
+    { label: "GitHub", path: "https://github.com/pronemo/Promptition_ARABIC", icon: "i-github" },
+    { label: "Pinterest", path: "https://www.pinterest.com/pronemo010/", icon: "i-pinterest" },
   ],
 };
 
