@@ -107,7 +107,7 @@ export function renderDetailHead(item, type, target = "[data-detail-head]") {
   render(container, `
     <div class="detail-head">
       <div class="detail-cover">
-        <img src="${cover}" alt="${escapeHtml(name)}" width="360" height="360" decoding="async">
+        <img src="${cover}" alt="${escapeHtml(name)}" width="360" height="360" decoding="async" onload="this.parentElement.classList.toggle('is-portrait', this.naturalHeight > this.naturalWidth)">
       </div>
       <div class="detail-info">
         ${item.rating != null ? `<div class="detail-sub">${ratingStars(item.rating, { count: item.ratingsCount })}</div>` : ""}

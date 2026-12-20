@@ -68,7 +68,7 @@ export function card(item, type) {
   return `
     <article class="card" data-type="${escapeHtml(type)}" data-id="${escapeHtml(item.id)}">
       <div class="card-cover">
-        <img src="${cover}" alt="" width="640" height="400" loading="lazy" decoding="async">
+        <img src="${cover}" alt="" width="640" height="400" loading="lazy" decoding="async" onload="this.parentElement.classList.toggle('is-portrait', this.naturalHeight > this.naturalWidth)">
         <button class="card-fav js-fav${isFav ? " is-fav" : ""}" data-type="${escapeHtml(type)}" data-id="${escapeHtml(item.id)}"
           aria-label="${isFav ? t("Remove from favorites") : t("Add to favorites")}" aria-pressed="${isFav}">
           ${icon(isFav ? "i-heart-filled" : "i-heart")}

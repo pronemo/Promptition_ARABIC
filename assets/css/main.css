@@ -1073,6 +1073,10 @@ table {
   height: 100%;
   object-fit: cover;
 }
+/* Portrait uploads (e.g. 9:16 ComfyUI art): keep the subject's head in frame */
+.card-cover.is-portrait img {
+  object-position: center 15%;
+}
 .card-cover-tint {
   position: absolute;
   inset: 0;
@@ -2978,6 +2982,11 @@ table {
   height: 100%;
   object-fit: cover;
 }
+/* Portrait uploads: show the full vertical artwork instead of a landscape crop */
+.detail-cover.is-portrait {
+  width: 220px;
+  aspect-ratio: 9 / 16;
+}
 .detail-info {
   flex: 1;
   min-width: 0;
@@ -3017,6 +3026,9 @@ table {
   .detail-cover {
     width: 100%;
     max-width: 260px;
+  }
+  .detail-cover.is-portrait {
+    max-width: 220px;
   }
   .detail-title {
     font-size: var(--fs-2xl);
