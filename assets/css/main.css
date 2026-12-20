@@ -1075,7 +1075,7 @@ table {
 }
 /* Portrait uploads (e.g. 9:16 ComfyUI art): keep the subject's head in frame */
 .card-cover.is-portrait img {
-  object-position: center 15%;
+  object-position: center 0%;
 }
 .card-cover-tint {
   position: absolute;

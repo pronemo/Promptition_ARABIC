@@ -122,6 +122,10 @@ export function renderDetailHead(item, type, target = "[data-detail-head]") {
 
   const actionsSlot = container.querySelector("[data-detail-actions]");
   if (actionsSlot) actionsSlot.replaceWith(actions);
+  const coverImg = container.querySelector(".detail-cover img");
+  if (coverImg?.complete && coverImg.naturalHeight > coverImg.naturalWidth) {
+    coverImg.parentElement.classList.add("is-portrait");
+  }
 }
 
 function shareButton(type, item) {
