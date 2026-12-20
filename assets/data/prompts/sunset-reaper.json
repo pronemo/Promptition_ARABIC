@@ -1,0 +1,72 @@
+{
+  "id": "sunset-reaper",
+  "ar": {
+    "name": "حاصد الغروب الوردي",
+    "category": "خيال مظلم",
+    "description": "لقطة قريبة لحاصد أرواح هيكلي بعباءة ممزقة متآكلة كالمعدن المصبوب، يمسك سلسلة حديد ثقيلة بأصابع مخلبية تحت سماء غروب وردية وجزر صخرية عائمة. خيال مظلم نحتي بمقاس عمودي 9:16 مناسب للخلفيات والريلز.",
+    "positive": "لقطة قريبة من الجانب لشخصية هيكلية بعباءة ممزقة ذات قلنسوة وأصابع حادة مخلبية تمسك سلسلة حديد ثقيلة، في منظر خيالي سريالي بسماء غروب دافئة وردية وبرتقالية وأجرام سماوية عائمة. تتمتع الشخصية والعناصر بجمالية نحتية مختلطة الوسائط وملمس بارز متآكل يشبه المعدن المصبوب. إضاءة درامية عالية التباين تبرز ملمس القماش وبنية العظام أمام تضاريس غريبة وجزر صخرية عائمة. لوحة ألوان تمزج الأزرق والبنفسجي العميقين مع البرتقالي والوردي الدافئين، تفاصيل فائقة وأسطح ملموسة وألوان زاهية وأسلوب فني ريفي غني. شعار فني في الركن العلوي الأيسر مكتوب عليه 'IBIB' <lora:kroma-v0.1:1.0> <lora:krea2_Dark-orange:1.0> <lora:krea2_ta86_inkriot_V2:1.0> <lora:KreaComBook_E10:1.0> <lora:YFG-Thorn-Krea2_3.2k-v1:1.0>",
+    "negative": "",
+    "settings": {
+      "width": 1088,
+      "height": 1920,
+      "steps": 8,
+      "cfg": 1.0,
+      "sampler": "euler",
+      "model": "Krea 2 Turbo",
+      "aspect": "9:16",
+      "seed": 739479926925530
+    },
+    "tags": [
+      "خيال مظلم",
+      "هيكل عظمي",
+      "حاصد أرواح",
+      "سلسلة",
+      "غروب وردي",
+      "Krea2"
+    ],
+    "examples": [
+      {
+        "title": "نفس التكوين بسماء عاصفة",
+        "positive": "لقطة قريبة لحاصد أرواح هيكلي بعباءة ممزقة يمسك سلسلة حديد ثقيلة تحت سماء عاصفة رمادية وبرق بعيد، جزر صخرية عائمة، ملمس معدني متآكل، إضاءة درامية، خيال مظلم، مقاس عمودي 9:16 <lora:kroma-v0.1:1.0> <lora:krea2_Dark-orange:1.0> <lora:krea2_ta86_inkriot_V2:1.0> <lora:KreaComBook_E10:1.0> <lora:YFG-Thorn-Krea2_3.2k-v1:1.0>"
+      }
+    ]
+  },
+  "name": "Sunset Reaper",
+  "type": "prompt",
+  "category": "Dark Fantasy",
+  "cover": 10,
+  "featured": true,
+  "image": "assets/images/uploads/2026-12-03-0844_krea2_turbo_fp8_739479926925530_00001_.png",
+  "description": "Close-up of a skeletal reaper in tattered, cast-metal-textured robes holding a heavy iron chain under a pink sunset sky with floating rock islands. Sculptural dark fantasy in vertical 9:16, ideal for wallpapers and reels.",
+  "positive": "Close-up profile view of a skeletal figure in tattered, hooded robes with sharp, claw-like fingers holding a heavy iron chain, set against a surreal, fantastical landscape with a warm pink and orange sunset sky and floating celestial bodies. The figure and objects possess a mixed-media, sculptural aesthetic with an embossed, weathered grunge texture resembling cast metal. Dramatic high-contrast chiaroscuro lighting emphasizing fabric texture and bone structure against alien terrain and floating rock islands. Color palette blending deep blues and purples with warm oranges and pinks, vivid earthy atmosphere, high detail, tactile surfaces, rich rustic artistic style. An artistic logo in the upper left corner that reads 'IBIB' <lora:kroma-v0.1:1.0> <lora:krea2_Dark-orange:1.0> <lora:krea2_ta86_inkriot_V2:1.0> <lora:KreaComBook_E10:1.0> <lora:YFG-Thorn-Krea2_3.2k-v1:1.0>",
+  "negative": "",
+  "settings": {
+    "width": 1088,
+    "height": 1920,
+    "steps": 8,
+    "cfg": 1.0,
+    "sampler": "euler",
+    "model": "Krea 2 Turbo",
+    "aspect": "9:16",
+    "seed": 739479926925530
+  },
+  "tags": [
+    "dark-fantasy",
+    "skeleton",
+    "reaper",
+    "chain",
+    "pink-sunset",
+    "krea2"
+  ],
+  "examples": [
+    {
+      "title": "Same composition, stormy sky",
+      "positive": "close-up of a skeletal reaper in tattered hooded robes holding a heavy iron chain under a grey stormy sky with distant lightning, floating rock islands, weathered cast-metal texture, dramatic lighting, dark fantasy, vertical 9:16 <lora:kroma-v0.1:1.0> <lora:krea2_Dark-orange:1.0> <lora:krea2_ta86_inkriot_V2:1.0> <lora:KreaComBook_E10:1.0> <lora:YFG-Thorn-Krea2_3.2k-v1:1.0>"
+    }
+  ],
+  "related": [
+    "guardian-of-the-otherworld",
+    "cinematic-portrait",
+    "fantasy-landscape"
+  ]
+}

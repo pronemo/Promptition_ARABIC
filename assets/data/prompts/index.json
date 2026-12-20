@@ -1,8 +1,38 @@
 {
   "type": "prompts",
   "updated": "2026-12-20",
-  "count": 19,
+  "count": 20,
   "items": [
+    {
+      "id": "sunset-reaper",
+      "ar": {
+        "name": "حاصد الغروب الوردي",
+        "category": "خيال مظلم",
+        "description": "لقطة قريبة لحاصد أرواح هيكلي بعباءة ممزقة متآكلة كالمعدن المصبوب، يمسك سلسلة حديد ثقيلة بأصابع مخلبية تحت سماء غروب وردية وجزر صخرية عائمة. خيال مظلم نحتي بمقاس عمودي 9:16 مناسب للخلفيات والريلز.",
+        "tags": [
+          "خيال مظلم",
+          "هيكل عظمي",
+          "حاصد أرواح",
+          "سلسلة",
+          "غروب وردي",
+          "Krea2"
+        ]
+      },
+      "name": "Sunset Reaper",
+      "category": "Dark Fantasy",
+      "description": "Close-up of a skeletal reaper in tattered, cast-metal-textured robes holding a heavy iron chain under a pink sunset sky with floating rock islands. Sculptural dark fantasy in vertical 9:16, ideal for wallpapers and reels.",
+      "tags": [
+        "dark-fantasy",
+        "skeleton",
+        "reaper",
+        "chain",
+        "pink-sunset",
+        "krea2"
+      ],
+      "cover": 10,
+      "featured": true,
+      "image": "assets/images/uploads/2026-12-03-0844_krea2_turbo_fp8_739479926925530_00001_.png"
+    },
     {
       "id": "guardian-of-the-otherworld",
       "ar": {
