@@ -1331,6 +1331,10 @@ table {
    Components: empty-state.css
    ========================================================================== */
 
+.state-box[hidden] {
+  display: none;
+}
+
 .state-box {
   display: flex;
   flex-direction: column;

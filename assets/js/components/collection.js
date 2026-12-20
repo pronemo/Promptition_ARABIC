@@ -157,6 +157,7 @@ export class CollectionController {
       this.renderCategoryFilters();
       this.renderTagFilters();
       this.applyFilters();
+      this.setState("ready");
     } catch (err) {
       this.setState("error", err.message || "Failed to load data");
     }
