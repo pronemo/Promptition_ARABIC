@@ -1,8 +1,38 @@
 {
   "type": "prompts",
   "updated": "2026-12-20",
-  "count": 18,
+  "count": 19,
   "items": [
+    {
+      "id": "guardian-of-the-otherworld",
+      "ar": {
+        "name": "حارس العالم الآخر",
+        "category": "خيال مظلم",
+        "description": "شخصية هيكلية غامضة تحرس حدود عالم سريالي، عين متوهجة وسلسلة سوداء ومشهد صخري مهجور تحت شمس صغيرة. خيال مظلم حزين ومهيب بمقاس عمودي 9:16 مناسب للخلفيات والريلز.",
+        "tags": [
+          "خيال مظلم",
+          "هيكل عظمي",
+          "حاصد أرواح",
+          "سلسلة",
+          "غروب",
+          "Krea2"
+        ]
+      },
+      "name": "Guardian of the Otherworld",
+      "category": "Dark Fantasy",
+      "description": "A mysterious skeletal guardian at the border of a surreal world — glowing eye, black chain, and a barren rocky landscape under a small sun. Somber, majestic dark fantasy in vertical 9:16, ideal for wallpapers and reels.",
+      "tags": [
+        "dark-fantasy",
+        "skeleton",
+        "reaper",
+        "chain",
+        "sunset",
+        "krea2"
+      ],
+      "cover": 9,
+      "featured": true,
+      "image": "assets/images/uploads/2026-12-03-0533_krea2_turbo_fp8_772685037870855_00001_.png"
+    },
     {
       "id": "golden-hour-portrait",
       "ar": {

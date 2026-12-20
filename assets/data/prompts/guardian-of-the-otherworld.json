@@ -1,0 +1,72 @@
+{
+  "id": "guardian-of-the-otherworld",
+  "ar": {
+    "name": "حارس العالم الآخر",
+    "category": "خيال مظلم",
+    "description": "شخصية هيكلية غامضة تحرس حدود عالم سريالي، عين متوهجة وسلسلة سوداء ومشهد صخري مهجور تحت شمس صغيرة. خيال مظلم حزين ومهيب بمقاس عمودي 9:16 مناسب للخلفيات والريلز.",
+    "positive": "شخصية هيكلية بعباءة ممزقة ذات قلنسوة وأصابع حادة مخلبية تمسك سلسلة حديد ثقيلة، في منظر خيالي سريالي بسماء ذات درجات غروب دافئة وأجرام سماوية عائمة. تتمتع الشخصية والعناصر بجمالية نحتية مختلطة الوسائط وملمس بارز متآكل يشبه المعدن المصبوب. الإضاءة درامية عالية التباين، تبرز ملمس القماش وبنية العظام أمام خلفية ملحمية حالمة بتضاريس غريبة وجزر صخرية عائمة. تمزج لوحة الألوان الأزرق والبنفسجي العميقين مع البرتقالي والوردي الدافئين، لتصنع أجواء نابضة وترابية. تفاصيل فائقة وأسطح ملموسة وألوان زاهية وأسلوب فني ريفي غني. شعار فني في الركن العلوي الأيسر مكتوب عليه 'PRONEMO' <lora:kroma-v0.1:1.0> <lora:krea2_Dark-orange:1.0> <lora:krea2_ta86_inkriot_V2:1.0> <lora:KreaComBook_E10:1.0> <lora:YFG-Thorn-Krea2_3.2k-v1:1.0>",
+    "negative": "",
+    "settings": {
+      "width": 1088,
+      "height": 1920,
+      "steps": 8,
+      "cfg": 1.0,
+      "sampler": "euler",
+      "model": "Krea 2 Turbo",
+      "aspect": "9:16",
+      "seed": 772685037870855
+    },
+    "tags": [
+      "خيال مظلم",
+      "هيكل عظمي",
+      "حاصد أرواح",
+      "سلسلة",
+      "غروب",
+      "Krea2"
+    ],
+    "examples": [
+      {
+        "title": "نفس التكوين بسماء ليلية",
+        "positive": "شخصية هيكلية بعباءة ممزقة تمسك سلسلة حديد ثقيلة تحت سماء ليلية زرقاء عميقة وقمر صغير متوهج، جزر صخرية عائمة، إضاءة درامية، خيال مظلم، مقاس عمودي 9:16 <lora:kroma-v0.1:1.0> <lora:krea2_Dark-orange:1.0> <lora:krea2_ta86_inkriot_V2:1.0> <lora:KreaComBook_E10:1.0> <lora:YFG-Thorn-Krea2_3.2k-v1:1.0>"
+      }
+    ]
+  },
+  "name": "Guardian of the Otherworld",
+  "type": "prompt",
+  "category": "Dark Fantasy",
+  "cover": 9,
+  "featured": true,
+  "image": "assets/images/uploads/2026-12-03-0533_krea2_turbo_fp8_772685037870855_00001_.png",
+  "description": "A mysterious skeletal guardian at the border of a surreal world — glowing eye, black chain, and a barren rocky landscape under a small sun. Somber, majestic dark fantasy in vertical 9:16, ideal for wallpapers and reels.",
+  "positive": "A skeletal figure in tattered, hooded robes with sharp, claw-like fingers holding a heavy iron chain, set against a surreal, fantastical landscape with a sky of warm sunset tones and floating celestial bodies. The figure and objects possess a mixed-media, sculptural aesthetic with an embossed, weathered grunge texture resembling cast metal. The lighting is dramatic and high-contrast (chiaroscuro), emphasizing the texture of the fabric and bone structure against a dreamlike, epic background with alien terrain and floating rock islands. The color palette blends deep blues and purples with warm oranges and pinks, creating a vivid, earthy atmosphere. High detail, tactile surfaces, vivid colors, and a rich, rustic artistic style. An artistic logo in the upper left corner that reads 'PRONEMO' <lora:kroma-v0.1:1.0> <lora:krea2_Dark-orange:1.0> <lora:krea2_ta86_inkriot_V2:1.0> <lora:KreaComBook_E10:1.0> <lora:YFG-Thorn-Krea2_3.2k-v1:1.0>",
+  "negative": "",
+  "settings": {
+    "width": 1088,
+    "height": 1920,
+    "steps": 8,
+    "cfg": 1.0,
+    "sampler": "euler",
+    "model": "Krea 2 Turbo",
+    "aspect": "9:16",
+    "seed": 772685037870855
+  },
+  "tags": [
+    "dark-fantasy",
+    "skeleton",
+    "reaper",
+    "chain",
+    "sunset",
+    "krea2"
+  ],
+  "examples": [
+    {
+      "title": "Same composition, night sky",
+      "positive": "skeletal figure in tattered hooded robes holding a heavy iron chain under a deep blue night sky with a small glowing moon, floating rock islands, dramatic chiaroscuro lighting, dark fantasy, vertical 9:16 <lora:kroma-v0.1:1.0> <lora:krea2_Dark-orange:1.0> <lora:krea2_ta86_inkriot_V2:1.0> <lora:KreaComBook_E10:1.0> <lora:YFG-Thorn-Krea2_3.2k-v1:1.0>"
+    }
+  ],
+  "related": [
+    "cinematic-portrait",
+    "fantasy-landscape",
+    "cyberpunk-city"
+  ]
+}
