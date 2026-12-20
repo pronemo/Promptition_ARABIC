@@ -13,7 +13,7 @@ export const CONFIG = {
     tagline: "The AI Resource Library",
     description:
       "Curated models, LoRAs, prompts, styles, tools, workflows and guides for the open diffusion ecosystem.",
-    url: "https://promptition.example.com",
+    url: "https://pronemo.github.io/Promptition_ARABIC",
     version: "1.0.0",
   },
 
