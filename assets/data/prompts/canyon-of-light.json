@@ -1,0 +1,111 @@
+{
+  "id": "canyon-of-light",
+  "added": "2026-12-21",
+  "ar": {
+    "name": "وادي الضوء",
+    "category": "طبيعة",
+    "description": "جدران حجر رملي متموجة بدرجات البرتقالي والأحمر والماجنتا داخل وادٍ ضيق، وشق سماء زرقاء مضيئة من الأعلى. أربعة أمثلة بنفس البرومبت بـseeds ومقاسات مختلفة، مناسبة للخلفيات.",
+    "positive": "منظر داخلي سريالي فائق الواقعية لوادٍ ضيق بجدران حجر رملي ناعمة متموجة بانحناءات انسيابية كالأمواج بدرجات البرتقالي النابض والأحمر العميق والماجنتا. شق ضيق من سماء زرقاء مضيئة يتسلل من الأعلى في المنتصف ليصنع نقطة تركيز عالية التباين. أسطح الصخور بملمس زجاجي انسيابي ونقوش تعرية دوّارة معقدة، بإضاءة طبيعية سينمائية درامية تلقي ظلالًا عميقة في التجاويف وإبرازات ساطعة على الانحناءات. الأجواء دافئة وغامرة، تمزج الدقة الميكانيكية بالأشكال العضوية. التكوين ضيق وعمودي يبرز النقوش المعقدة والتباين بين درجات الأرض الدافئة والسماء الباردة. سريالية جيولوجية خالصة بتفاصيل عالية وتركيز حاد. شعار فني في الركن العلوي الأيسر مكتوب عليه 'IBIB' <lora:kroma-v0.1:1.0> <lora:krea2_Dark-orange:1.0> <lora:krea2_ta86_inkriot_V2:1.0> <lora:KreaComBook_E10:1.0> <lora:YFG-Thorn-Krea2_3.2k-v1:1.0>",
+    "negative": "",
+    "settings": {
+      "width": 1088,
+      "height": 1920,
+      "steps": 8,
+      "cfg": 1.0,
+      "sampler": "euler",
+      "model": "Krea 2 Turbo",
+      "aspect": "9:16",
+      "seed": 835937979212493
+    },
+    "tags": [
+      "طبيعة",
+      "وادي",
+      "حجر رملي",
+      "منظر طبيعي",
+      "خلفية",
+      "Krea2"
+    ],
+    "examples": [
+      {
+        "title": "مثال 1 — seed 835937979212493",
+        "positive": "منظر داخلي سريالي فائق الواقعية لوادٍ ضيق بجدران حجر رملي ناعمة متموجة بانحناءات انسيابية كالأمواج بدرجات البرتقالي النابض والأحمر العميق والماجنتا. شق ضيق من سماء زرقاء مضيئة يتسلل من الأعلى في المنتصف ليصنع نقطة تركيز عالية التباين. أسطح الصخور بملمس زجاجي انسيابي ونقوش تعرية دوّارة معقدة، بإضاءة طبيعية سينمائية درامية تلقي ظلالًا عميقة في التجاويف وإبرازات ساطعة على الانحناءات. الأجواء دافئة وغامرة، تمزج الدقة الميكانيكية بالأشكال العضوية. التكوين ضيق وعمودي يبرز النقوش المعقدة والتباين بين درجات الأرض الدافئة والسماء الباردة. سريالية جيولوجية خالصة بتفاصيل عالية وتركيز حاد. شعار فني في الركن العلوي الأيسر مكتوب عليه 'IBIB' <lora:kroma-v0.1:1.0> <lora:krea2_Dark-orange:1.0> <lora:krea2_ta86_inkriot_V2:1.0> <lora:KreaComBook_E10:1.0> <lora:YFG-Thorn-Krea2_3.2k-v1:1.0>",
+        "image": "assets/images/uploads/2026-12-02-0210_krea2_turbo_fp8_835937979212493_00001_.png"
+      },
+      {
+        "title": "مثال 2 — seed 721138345826269",
+        "positive": "منظر داخلي سريالي فائق الواقعية لوادٍ ضيق بجدران حجر رملي ناعمة متموجة بانحناءات انسيابية كالأمواج بدرجات البرتقالي النابض والأحمر العميق والماجنتا. شق ضيق من سماء زرقاء مضيئة يتسلل من الأعلى في المنتصف ليصنع نقطة تركيز عالية التباين. أسطح الصخور بملمس زجاجي انسيابي ونقوش تعرية دوّارة معقدة، بإضاءة طبيعية سينمائية درامية تلقي ظلالًا عميقة في التجاويف وإبرازات ساطعة على الانحناءات. الأجواء دافئة وغامرة، تمزج الدقة الميكانيكية بالأشكال العضوية. التكوين ضيق وعمودي يبرز النقوش المعقدة والتباين بين درجات الأرض الدافئة والسماء الباردة. سريالية جيولوجية خالصة بتفاصيل عالية وتركيز حاد. شعار فني في الركن العلوي الأيسر مكتوب عليه 'IBIB' <lora:kroma-v0.1:1.0> <lora:krea2_Dark-orange:1.0> <lora:krea2_ta86_inkriot_V2:1.0> <lora:KreaComBook_E10:1.0> <lora:YFG-Thorn-Krea2_3.2k-v1:1.0>",
+        "image": "assets/images/uploads/2026-12-01-5829_krea2_turbo_fp8_721138345826269_00001_.png"
+      },
+      {
+        "title": "مثال 3 — seed 1047972716092392",
+        "positive": "منظر داخلي سريالي فائق الواقعية لوادٍ ضيق بجدران حجر رملي ناعمة متموجة بانحناءات انسيابية كالأمواج بدرجات البرتقالي النابض والأحمر العميق والماجنتا. شق ضيق من سماء زرقاء مضيئة يتسلل من الأعلى في المنتصف ليصنع نقطة تركيز عالية التباين. أسطح الصخور بملمس زجاجي انسيابي ونقوش تعرية دوّارة معقدة، بإضاءة طبيعية سينمائية درامية تلقي ظلالًا عميقة في التجاويف وإبرازات ساطعة على الانحناءات. الأجواء دافئة وغامرة، تمزج الدقة الميكانيكية بالأشكال العضوية. التكوين ضيق وعمودي يبرز النقوش المعقدة والتباين بين درجات الأرض الدافئة والسماء الباردة. سريالية جيولوجية خالصة بتفاصيل عالية وتركيز حاد. شعار فني في الركن العلوي الأيسر مكتوب عليه 'IBIB' <lora:kroma-v0.1:1.0> <lora:krea2_Dark-orange:1.0> <lora:krea2_ta86_inkriot_V2:1.0> <lora:KreaComBook_E10:1.0> <lora:YFG-Thorn-Krea2_3.2k-v1:1.0>",
+        "image": "assets/images/uploads/2026-12-02-1053_krea2_turbo_fp8_1047972716092392_00001_.png"
+      },
+      {
+        "title": "مثال 4 — seed 223127717725490",
+        "positive": "منظر داخلي سريالي فائق الواقعية لوادٍ ضيق بجدران حجر رملي ناعمة متموجة بانحناءات انسيابية كالأمواج بدرجات البرتقالي النابض والأحمر العميق والماجنتا. شق ضيق من سماء زرقاء مضيئة يتسلل من الأعلى في المنتصف ليصنع نقطة تركيز عالية التباين. أسطح الصخور بملمس زجاجي انسيابي ونقوش تعرية دوّارة معقدة، بإضاءة طبيعية سينمائية درامية تلقي ظلالًا عميقة في التجاويف وإبرازات ساطعة على الانحناءات. الأجواء دافئة وغامرة، تمزج الدقة الميكانيكية بالأشكال العضوية. التكوين ضيق وعمودي يبرز النقوش المعقدة والتباين بين درجات الأرض الدافئة والسماء الباردة. سريالية جيولوجية خالصة بتفاصيل عالية وتركيز حاد. شعار فني في الركن العلوي الأيسر مكتوب عليه 'IBIB' <lora:kroma-v0.1:1.0> <lora:krea2_Dark-orange:1.0> <lora:krea2_ta86_inkriot_V2:1.0> <lora:KreaComBook_E10:1.0> <lora:YFG-Thorn-Krea2_3.2k-v1:1.0>",
+        "image": "assets/images/uploads/2026-12-02-0652_krea2_turbo_fp8_223127717725490_00001_.png"
+      }
+    ]
+  },
+  "name": "Canyon of Light",
+  "type": "prompt",
+  "category": "Nature",
+  "cover": 12,
+  "featured": true,
+  "image": "assets/images/uploads/2026-12-02-0210_krea2_turbo_fp8_835937979212493_00001_.png",
+  "gallery": [
+    "assets/images/uploads/2026-12-02-0210_krea2_turbo_fp8_835937979212493_00001_.png",
+    "assets/images/uploads/2026-12-01-5829_krea2_turbo_fp8_721138345826269_00001_.png",
+    "assets/images/uploads/2026-12-02-1053_krea2_turbo_fp8_1047972716092392_00001_.png",
+    "assets/images/uploads/2026-12-02-0652_krea2_turbo_fp8_223127717725490_00001_.png"
+  ],
+  "description": "Undulating sandstone walls in orange, red and magenta inside a slot canyon, with a narrow shaft of bright blue sky above. Four examples with the same prompt at different seeds and sizes, ideal for wallpapers.",
+  "positive": "A surreal, hyper-realistic interior view of a slot canyon featuring smooth, undulating sandstone walls with flowing, wave-like curves in vibrant orange, deep red, and magenta tones. A narrow shaft of bright, ethereal blue sky filters through the upper center, creating a high-contrast focal point. The rock surfaces exhibit a glass-like, fluid texture with intricate swirling erosion patterns, illuminated by dramatic, cinematic natural lighting that casts deep shadows in recesses and bright highlights on curves. The atmosphere is warm, immersive, and atmospheric, blending mechanical precision with organic forms. The composition is tight and vertical, emphasizing the intricate patterns and the contrast between the warm earth tones and the cool sky. No cars or watches; purely geological surrealism with high detail and sharp focus. An artistic logo in the upper left corner that reads 'IBIB' <lora:kroma-v0.1:1.0> <lora:krea2_Dark-orange:1.0> <lora:krea2_ta86_inkriot_V2:1.0> <lora:KreaComBook_E10:1.0> <lora:YFG-Thorn-Krea2_3.2k-v1:1.0>",
+  "negative": "",
+  "settings": {
+    "width": 1088,
+    "height": 1920,
+    "steps": 8,
+    "cfg": 1.0,
+    "sampler": "euler",
+    "model": "Krea 2 Turbo",
+    "aspect": "9:16",
+    "seed": 835937979212493
+  },
+  "tags": [
+    "nature",
+    "canyon",
+    "sandstone",
+    "landscape",
+    "wallpaper",
+    "krea2"
+  ],
+  "examples": [
+    {
+      "title": "Example 1 — seed 835937979212493",
+      "positive": "A surreal, hyper-realistic interior view of a slot canyon featuring smooth, undulating sandstone walls with flowing, wave-like curves in vibrant orange, deep red, and magenta tones. A narrow shaft of bright, ethereal blue sky filters through the upper center, creating a high-contrast focal point. The rock surfaces exhibit a glass-like, fluid texture with intricate swirling erosion patterns, illuminated by dramatic, cinematic natural lighting that casts deep shadows in recesses and bright highlights on curves. The atmosphere is warm, immersive, and atmospheric, blending mechanical precision with organic forms. The composition is tight and vertical, emphasizing the intricate patterns and the contrast between the warm earth tones and the cool sky. No cars or watches; purely geological surrealism with high detail and sharp focus. An artistic logo in the upper left corner that reads 'IBIB' <lora:kroma-v0.1:1.0> <lora:krea2_Dark-orange:1.0> <lora:krea2_ta86_inkriot_V2:1.0> <lora:KreaComBook_E10:1.0> <lora:YFG-Thorn-Krea2_3.2k-v1:1.0>",
+      "image": "assets/images/uploads/2026-12-02-0210_krea2_turbo_fp8_835937979212493_00001_.png"
+    },
+    {
+      "title": "Example 2 — seed 721138345826269",
+      "positive": "A surreal, hyper-realistic interior view of a slot canyon featuring smooth, undulating sandstone walls with flowing, wave-like curves in vibrant orange, deep red, and magenta tones. A narrow shaft of bright, ethereal blue sky filters through the upper center, creating a high-contrast focal point. The rock surfaces exhibit a glass-like, fluid texture with intricate swirling erosion patterns, illuminated by dramatic, cinematic natural lighting that casts deep shadows in recesses and bright highlights on curves. The atmosphere is warm, immersive, and atmospheric, blending mechanical precision with organic forms. The composition is tight and vertical, emphasizing the intricate patterns and the contrast between the warm earth tones and the cool sky. No cars or watches; purely geological surrealism with high detail and sharp focus. An artistic logo in the upper left corner that reads 'IBIB' <lora:kroma-v0.1:1.0> <lora:krea2_Dark-orange:1.0> <lora:krea2_ta86_inkriot_V2:1.0> <lora:KreaComBook_E10:1.0> <lora:YFG-Thorn-Krea2_3.2k-v1:1.0>",
+      "image": "assets/images/uploads/2026-12-01-5829_krea2_turbo_fp8_721138345826269_00001_.png"
+    },
+    {
+      "title": "Example 3 — seed 1047972716092392",
+      "positive": "A surreal, hyper-realistic interior view of a slot canyon featuring smooth, undulating sandstone walls with flowing, wave-like curves in vibrant orange, deep red, and magenta tones. A narrow shaft of bright, ethereal blue sky filters through the upper center, creating a high-contrast focal point. The rock surfaces exhibit a glass-like, fluid texture with intricate swirling erosion patterns, illuminated by dramatic, cinematic natural lighting that casts deep shadows in recesses and bright highlights on curves. The atmosphere is warm, immersive, and atmospheric, blending mechanical precision with organic forms. The composition is tight and vertical, emphasizing the intricate patterns and the contrast between the warm earth tones and the cool sky. No cars or watches; purely geological surrealism with high detail and sharp focus. An artistic logo in the upper left corner that reads 'IBIB' <lora:kroma-v0.1:1.0> <lora:krea2_Dark-orange:1.0> <lora:krea2_ta86_inkriot_V2:1.0> <lora:KreaComBook_E10:1.0> <lora:YFG-Thorn-Krea2_3.2k-v1:1.0>",
+      "image": "assets/images/uploads/2026-12-02-1053_krea2_turbo_fp8_1047972716092392_00001_.png"
+    },
+    {
+      "title": "Example 4 — seed 223127717725490",
+      "positive": "A surreal, hyper-realistic interior view of a slot canyon featuring smooth, undulating sandstone walls with flowing, wave-like curves in vibrant orange, deep red, and magenta tones. A narrow shaft of bright, ethereal blue sky filters through the upper center, creating a high-contrast focal point. The rock surfaces exhibit a glass-like, fluid texture with intricate swirling erosion patterns, illuminated by dramatic, cinematic natural lighting that casts deep shadows in recesses and bright highlights on curves. The atmosphere is warm, immersive, and atmospheric, blending mechanical precision with organic forms. The composition is tight and vertical, emphasizing the intricate patterns and the contrast between the warm earth tones and the cool sky. No cars or watches; purely geological surrealism with high detail and sharp focus. An artistic logo in the upper left corner that reads 'IBIB' <lora:kroma-v0.1:1.0> <lora:krea2_Dark-orange:1.0> <lora:krea2_ta86_inkriot_V2:1.0> <lora:KreaComBook_E10:1.0> <lora:YFG-Thorn-Krea2_3.2k-v1:1.0>",
+      "image": "assets/images/uploads/2026-12-02-0652_krea2_turbo_fp8_223127717725490_00001_.png"
+    }
+  ],
+  "related": [
+    "galaxy-rhythm",
+    "fantasy-landscape",
+    "guardian-of-the-otherworld"
+  ]
+}
