@@ -4260,3 +4260,6 @@ html[dir="rtl"] .prompt-box {
   direction: ltr;
   text-align: left;
 }
+
+.example-card .ex-cover.ex-real { aspect-ratio: 3 / 4; }
+.example-card .ex-cover.ex-real img { width: 100%; height: 100%; object-fit: cover; object-position: center 0%; display: block; }
