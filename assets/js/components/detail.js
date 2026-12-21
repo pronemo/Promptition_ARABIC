@@ -188,7 +188,7 @@ export function examplesSection(item, type) {
             const label = ex.title || ex.prompt || ex.positive || "Example";
             return `
               <div class="example-card">
-                <div class="ex-cover"><img src="${shotUrl((item.cover + i) % 12 + 1, truncate(label, 30))}" alt="${escapeHtml(truncate(label, 30))}" loading="lazy" decoding="async"></div>
+                <div class="ex-cover${ex.image ? " ex-real" : ""}"><img src="${ex.image || shotUrl((item.cover + i) % 12 + 1, truncate(label, 30))}" alt="${escapeHtml(truncate(label, 30))}" loading="lazy" decoding="async"></div>
                 <div class="ex-body"><p class="ex-title">${escapeHtml(truncate(label, 60))}</p></div>
               </div>`;
           })
