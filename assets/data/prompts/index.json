@@ -1,8 +1,39 @@
 {
   "type": "prompts",
   "updated": "2026-12-21",
-  "count": 21,
+  "count": 22,
   "items": [
+    {
+      "id": "canyon-of-light",
+      "added": "2026-12-21",
+      "ar": {
+        "name": "وادي الضوء",
+        "category": "طبيعة",
+        "description": "جدران حجر رملي متموجة بدرجات البرتقالي والأحمر والماجنتا داخل وادٍ ضيق، وشق سماء زرقاء مضيئة من الأعلى. أربعة أمثلة بنفس البرومبت بـseeds ومقاسات مختلفة، مناسبة للخلفيات.",
+        "tags": [
+          "طبيعة",
+          "وادي",
+          "حجر رملي",
+          "منظر طبيعي",
+          "خلفية",
+          "Krea2"
+        ]
+      },
+      "name": "Canyon of Light",
+      "category": "Nature",
+      "description": "Undulating sandstone walls in orange, red and magenta inside a slot canyon, with a narrow shaft of bright blue sky above. Four examples with the same prompt at different seeds and sizes, ideal for wallpapers.",
+      "tags": [
+        "nature",
+        "canyon",
+        "sandstone",
+        "landscape",
+        "wallpaper",
+        "krea2"
+      ],
+      "cover": 12,
+      "featured": true,
+      "image": "assets/images/uploads/2026-12-02-0210_krea2_turbo_fp8_835937979212493_00001_.png"
+    },
     {
       "id": "galaxy-rhythm",
       "ar": {
