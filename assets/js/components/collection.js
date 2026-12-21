@@ -56,7 +56,7 @@ export class CollectionController {
       q: "",
       category: [],
       tags: [],
-      sort: "popular",
+      sort: "newest",
       page: 1,
       view: "grid",
       favoritesOnly: false,
@@ -83,7 +83,7 @@ export class CollectionController {
     this.state.q = String(params.q || "");
     this.state.category = toArray(params.category);
     this.state.tags = toArray(params.tag || params.tags);
-    this.state.sort = SORT_LABELS[params.sort] ? params.sort : "popular";
+    this.state.sort = SORT_LABELS[params.sort] ? params.sort : "newest";
     this.state.page = Math.max(1, parseInt(params.page, 10) || 1);
     this.state.view = params.view === "list" ? "list" : "grid";
     this.state.favoritesOnly = params.favorites === "1";
@@ -98,7 +98,7 @@ export class CollectionController {
     if (this.state.q) params.q = this.state.q;
     if (this.state.category.length) params.category = this.state.category;
     if (this.state.tags.length) params.tag = this.state.tags;
-    if (this.state.sort !== "popular") params.sort = this.state.sort;
+    if (this.state.sort !== "newest") params.sort = this.state.sort;
     if (this.state.page > 1) params.page = this.state.page;
     if (this.state.view !== "grid") params.view = this.state.view;
     if (this.state.favoritesOnly) params.favorites = "1";
