@@ -1,8 +1,38 @@
 {
   "type": "prompts",
-  "updated": "2026-12-20",
-  "count": 20,
+  "updated": "2026-12-21",
+  "count": 21,
   "items": [
+    {
+      "id": "galaxy-rhythm",
+      "ar": {
+        "name": "إيقاع المجرة",
+        "category": "فن كوني",
+        "description": "ولد بسماعات بنفسجية وتيشيرت تاي-داي يرقص على إيقاعه الخاص أمام قمر أحمر ومنظر كوني، بأسلوب النحت المحفور والبلاط المعدني المعتّق. أربعة أمثلة مولّدة بنفس البرومبت بـseeds مختلفة.",
+        "tags": [
+          "فن كوني",
+          "موسيقى",
+          "سماعات",
+          "رقص",
+          "قمر أحمر",
+          "Krea2"
+        ]
+      },
+      "name": "Galaxy Rhythm",
+      "category": "Cosmic Art",
+      "description": "A boy in purple headphones and a tie-dye shirt dances to his own rhythm before a red moon and cosmic landscape, in chiseled-relief sculpture style on weathered metal tiles. Four examples generated with the same prompt at different seeds.",
+      "tags": [
+        "cosmic-art",
+        "music",
+        "headphones",
+        "dancing",
+        "red-moon",
+        "krea2"
+      ],
+      "cover": 11,
+      "featured": true,
+      "image": "assets/images/uploads/2026-12-03-4057_krea2_turbo_fp8_114428253775858_00001_.png"
+    },
     {
       "id": "sunset-reaper",
       "ar": {
