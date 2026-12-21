@@ -1,0 +1,110 @@
+{
+  "id": "galaxy-rhythm",
+  "ar": {
+    "name": "إيقاع المجرة",
+    "category": "فن كوني",
+    "description": "ولد بسماعات بنفسجية وتيشيرت تاي-داي يرقص على إيقاعه الخاص أمام قمر أحمر ومنظر كوني، بأسلوب النحت المحفور والبلاط المعدني المعتّق. أربعة أمثلة مولّدة بنفس البرومبت بـseeds مختلفة.",
+    "positive": "ولد صغير بشعر داكن مبعثر وأنف كبير يقف في وضعية رقص مسترخية ممسكًا سماعات بنفسجية على رأسه. يرتدي تيشيرت تاي-داي ملونًا بأزرق ووردي، وشورت جينز ممزقًا بحواف مطوية، وحذاءً رياضيًا أزرق عالي الرقبة بأربطة مرتخية. المشهد كله بأسلوب وسائط مختلطة يمزج العناصر النحتية بالأسطح المرسومة، بملمس ملموس يشبه ألواح المعدن أو السيراميك المصنوعة يدويًا مع خدوش وأسطح معتّقة. الخلفية منظر كوني سريالي تحت سماء ديناميكية بأحمر عميق وبرتقالي محروق وأوكر وأزرق مخضر باهت، مع قمر كبير وكوكب أحمر وتكوينات صخرية عائمة وتضاريس وعرة. إضاءة درامية موجهة بإبرازات قوية وظلال عميقة، شبكة بلاطات مستطيلة وزخرفة دائرية بارزة، ملمس نقش محفور فائق الواقعية. شعار فني في الركن العلوي الأيسر مكتوب عليه 'IBIB' <lora:kroma-v0.1:1.0> <lora:krea2_Dark-orange:1.0> <lora:krea2_ta86_inkriot_V2:1.0> <lora:KreaComBook_E10:1.0> <lora:YFG-Thorn-Krea2_3.2k-v1:1.0>",
+    "negative": "",
+    "settings": {
+      "width": 1088,
+      "height": 1920,
+      "steps": 8,
+      "cfg": 1.0,
+      "sampler": "euler",
+      "model": "Krea 2 Turbo",
+      "aspect": "9:16",
+      "seed": 114428253775858
+    },
+    "tags": [
+      "فن كوني",
+      "موسيقى",
+      "سماعات",
+      "رقص",
+      "قمر أحمر",
+      "Krea2"
+    ],
+    "examples": [
+      {
+        "title": "مثال 1 — seed 114428253775858",
+        "positive": "ولد صغير بشعر داكن مبعثر وأنف كبير يقف في وضعية رقص مسترخية ممسكًا سماعات بنفسجية على رأسه. يرتدي تيشيرت تاي-داي ملونًا بأزرق ووردي، وشورت جينز ممزقًا بحواف مطوية، وحذاءً رياضيًا أزرق عالي الرقبة بأربطة مرتخية. المشهد كله بأسلوب وسائط مختلطة يمزج العناصر النحتية بالأسطح المرسومة، بملمس ملموس يشبه ألواح المعدن أو السيراميك المصنوعة يدويًا مع خدوش وأسطح معتّقة. الخلفية منظر كوني سريالي تحت سماء ديناميكية بأحمر عميق وبرتقالي محروق وأوكر وأزرق مخضر باهت، مع قمر كبير وكوكب أحمر وتكوينات صخرية عائمة وتضاريس وعرة. إضاءة درامية موجهة بإبرازات قوية وظلال عميقة، شبكة بلاطات مستطيلة وزخرفة دائرية بارزة، ملمس نقش محفور فائق الواقعية. شعار فني في الركن العلوي الأيسر مكتوب عليه 'IBIB' <lora:kroma-v0.1:1.0> <lora:krea2_Dark-orange:1.0> <lora:krea2_ta86_inkriot_V2:1.0> <lora:KreaComBook_E10:1.0> <lora:YFG-Thorn-Krea2_3.2k-v1:1.0>",
+        "image": "assets/images/uploads/2026-12-03-4057_krea2_turbo_fp8_114428253775858_00001_.png"
+      },
+      {
+        "title": "مثال 2 — seed 748873080901182",
+        "positive": "ولد صغير بشعر داكن مبعثر وأنف كبير يقف في وضعية رقص مسترخية ممسكًا سماعات بنفسجية على رأسه. يرتدي تيشيرت تاي-داي ملونًا بأزرق ووردي، وشورت جينز ممزقًا بحواف مطوية، وحذاءً رياضيًا أزرق عالي الرقبة بأربطة مرتخية. المشهد كله بأسلوب وسائط مختلطة يمزج العناصر النحتية بالأسطح المرسومة، بملمس ملموس يشبه ألواح المعدن أو السيراميك المصنوعة يدويًا مع خدوش وأسطح معتّقة. الخلفية منظر كوني سريالي تحت سماء ديناميكية بأحمر عميق وبرتقالي محروق وأوكر وأزرق مخضر باهت، مع قمر كبير وكوكب أحمر وتكوينات صخرية عائمة وتضاريس وعرة. إضاءة درامية موجهة بإبرازات قوية وظلال عميقة، شبكة بلاطات مستطيلة وزخرفة دائرية بارزة، ملمس نقش محفور فائق الواقعية. شعار فني في الركن العلوي الأيسر مكتوب عليه 'IBIB' <lora:kroma-v0.1:1.0> <lora:krea2_Dark-orange:1.0> <lora:krea2_ta86_inkriot_V2:1.0> <lora:KreaComBook_E10:1.0> <lora:YFG-Thorn-Krea2_3.2k-v1:1.0>",
+        "image": "assets/images/uploads/2026-12-03-3441_krea2_turbo_fp8_748873080901182_00001_.png"
+      },
+      {
+        "title": "مثال 3 — seed 709206308531891",
+        "positive": "ولد صغير بشعر داكن مبعثر وأنف كبير يقف في وضعية رقص مسترخية ممسكًا سماعات بنفسجية على رأسه. يرتدي تيشيرت تاي-داي ملونًا بأزرق ووردي، وشورت جينز ممزقًا بحواف مطوية، وحذاءً رياضيًا أزرق عالي الرقبة بأربطة مرتخية. المشهد كله بأسلوب وسائط مختلطة يمزج العناصر النحتية بالأسطح المرسومة، بملمس ملموس يشبه ألواح المعدن أو السيراميك المصنوعة يدويًا مع خدوش وأسطح معتّقة. الخلفية منظر كوني سريالي تحت سماء ديناميكية بأحمر عميق وبرتقالي محروق وأوكر وأزرق مخضر باهت، مع قمر كبير وكوكب أحمر وتكوينات صخرية عائمة وتضاريس وعرة. إضاءة درامية موجهة بإبرازات قوية وظلال عميقة، شبكة بلاطات مستطيلة وزخرفة دائرية بارزة، ملمس نقش محفور فائق الواقعية. شعار فني في الركن العلوي الأيسر مكتوب عليه 'IBIB' <lora:kroma-v0.1:1.0> <lora:krea2_Dark-orange:1.0> <lora:krea2_ta86_inkriot_V2:1.0> <lora:KreaComBook_E10:1.0> <lora:YFG-Thorn-Krea2_3.2k-v1:1.0>",
+        "image": "assets/images/uploads/2026-12-03-3620_krea2_turbo_fp8_709206308531891_00001_.png"
+      },
+      {
+        "title": "مثال 4 — seed 268022513542264",
+        "positive": "ولد صغير بشعر داكن مبعثر وأنف كبير يقف في وضعية رقص مسترخية ممسكًا سماعات بنفسجية على رأسه. يرتدي تيشيرت تاي-داي ملونًا بأزرق ووردي، وشورت جينز ممزقًا بحواف مطوية، وحذاءً رياضيًا أزرق عالي الرقبة بأربطة مرتخية. المشهد كله بأسلوب وسائط مختلطة يمزج العناصر النحتية بالأسطح المرسومة، بملمس ملموس يشبه ألواح المعدن أو السيراميك المصنوعة يدويًا مع خدوش وأسطح معتّقة. الخلفية منظر كوني سريالي تحت سماء ديناميكية بأحمر عميق وبرتقالي محروق وأوكر وأزرق مخضر باهت، مع قمر كبير وكوكب أحمر وتكوينات صخرية عائمة وتضاريس وعرة. إضاءة درامية موجهة بإبرازات قوية وظلال عميقة، شبكة بلاطات مستطيلة وزخرفة دائرية بارزة، ملمس نقش محفور فائق الواقعية. شعار فني في الركن العلوي الأيسر مكتوب عليه 'IBIB' <lora:kroma-v0.1:1.0> <lora:krea2_Dark-orange:1.0> <lora:krea2_ta86_inkriot_V2:1.0> <lora:KreaComBook_E10:1.0> <lora:YFG-Thorn-Krea2_3.2k-v1:1.0>",
+        "image": "assets/images/uploads/2026-12-03-3830_krea2_turbo_fp8_268022513542264_00001_.png"
+      }
+    ]
+  },
+  "name": "Galaxy Rhythm",
+  "type": "prompt",
+  "category": "Cosmic Art",
+  "cover": 11,
+  "featured": true,
+  "image": "assets/images/uploads/2026-12-03-4057_krea2_turbo_fp8_114428253775858_00001_.png",
+  "gallery": [
+    "assets/images/uploads/2026-12-03-4057_krea2_turbo_fp8_114428253775858_00001_.png",
+    "assets/images/uploads/2026-12-03-3441_krea2_turbo_fp8_748873080901182_00001_.png",
+    "assets/images/uploads/2026-12-03-3620_krea2_turbo_fp8_709206308531891_00001_.png",
+    "assets/images/uploads/2026-12-03-3830_krea2_turbo_fp8_268022513542264_00001_.png"
+  ],
+  "description": "A boy in purple headphones and a tie-dye shirt dances to his own rhythm before a red moon and cosmic landscape, in chiseled-relief sculpture style on weathered metal tiles. Four examples generated with the same prompt at different seeds.",
+  "positive": "A young boy with messy dark hair and a large nose stands in a relaxed, dancing pose, holding purple over-ear headphones to his head. He wears a colorful tie-dye t-shirt with blue and pink patterns, distressed denim shorts with rolled cuffs, and dirty blue high-top sneakers with loose laces. The entire scene is rendered in a mixed-media aesthetic blending sculptural elements with painted surfaces, featuring a tactile, textured look resembling handcrafted metal or ceramic panels with visible scratches and weathered surfaces. The background depicts a surreal, cosmic landscape under a dynamic sky with deep reds, burnt oranges, ochres, and muted teals and blues, featuring a large moon, a red planet, floating rock formations and rugged terrain. Dramatic directional lighting with strong highlights and deep shadows, geometric grid of rectangular tiles and a prominent circular motif, hyper-realistic chiseled-relief texture. An artistic logo in the upper left corner that reads 'IBIB' <lora:kroma-v0.1:1.0> <lora:krea2_Dark-orange:1.0> <lora:krea2_ta86_inkriot_V2:1.0> <lora:KreaComBook_E10:1.0> <lora:YFG-Thorn-Krea2_3.2k-v1:1.0>",
+  "negative": "",
+  "settings": {
+    "width": 1088,
+    "height": 1920,
+    "steps": 8,
+    "cfg": 1.0,
+    "sampler": "euler",
+    "model": "Krea 2 Turbo",
+    "aspect": "9:16",
+    "seed": 114428253775858
+  },
+  "tags": [
+    "cosmic-art",
+    "music",
+    "headphones",
+    "dancing",
+    "red-moon",
+    "krea2"
+  ],
+  "examples": [
+    {
+      "title": "Example 1 — seed 114428253775858",
+      "positive": "A young boy with messy dark hair and a large nose stands in a relaxed, dancing pose, holding purple over-ear headphones to his head. He wears a colorful tie-dye t-shirt with blue and pink patterns, distressed denim shorts with rolled cuffs, and dirty blue high-top sneakers with loose laces. The entire scene is rendered in a mixed-media aesthetic blending sculptural elements with painted surfaces, featuring a tactile, textured look resembling handcrafted metal or ceramic panels with visible scratches and weathered surfaces. The background depicts a surreal, cosmic landscape under a dynamic sky with deep reds, burnt oranges, ochres, and muted teals and blues, featuring a large moon, a red planet, floating rock formations and rugged terrain. Dramatic directional lighting with strong highlights and deep shadows, geometric grid of rectangular tiles and a prominent circular motif, hyper-realistic chiseled-relief texture. An artistic logo in the upper left corner that reads 'IBIB' <lora:kroma-v0.1:1.0> <lora:krea2_Dark-orange:1.0> <lora:krea2_ta86_inkriot_V2:1.0> <lora:KreaComBook_E10:1.0> <lora:YFG-Thorn-Krea2_3.2k-v1:1.0>",
+      "image": "assets/images/uploads/2026-12-03-4057_krea2_turbo_fp8_114428253775858_00001_.png"
+    },
+    {
+      "title": "Example 2 — seed 748873080901182",
+      "positive": "A young boy with messy dark hair and a large nose stands in a relaxed, dancing pose, holding purple over-ear headphones to his head. He wears a colorful tie-dye t-shirt with blue and pink patterns, distressed denim shorts with rolled cuffs, and dirty blue high-top sneakers with loose laces. The entire scene is rendered in a mixed-media aesthetic blending sculptural elements with painted surfaces, featuring a tactile, textured look resembling handcrafted metal or ceramic panels with visible scratches and weathered surfaces. The background depicts a surreal, cosmic landscape under a dynamic sky with deep reds, burnt oranges, ochres, and muted teals and blues, featuring a large moon, a red planet, floating rock formations and rugged terrain. Dramatic directional lighting with strong highlights and deep shadows, geometric grid of rectangular tiles and a prominent circular motif, hyper-realistic chiseled-relief texture. An artistic logo in the upper left corner that reads 'IBIB' <lora:kroma-v0.1:1.0> <lora:krea2_Dark-orange:1.0> <lora:krea2_ta86_inkriot_V2:1.0> <lora:KreaComBook_E10:1.0> <lora:YFG-Thorn-Krea2_3.2k-v1:1.0>",
+      "image": "assets/images/uploads/2026-12-03-3441_krea2_turbo_fp8_748873080901182_00001_.png"
+    },
+    {
+      "title": "Example 3 — seed 709206308531891",
+      "positive": "A young boy with messy dark hair and a large nose stands in a relaxed, dancing pose, holding purple over-ear headphones to his head. He wears a colorful tie-dye t-shirt with blue and pink patterns, distressed denim shorts with rolled cuffs, and dirty blue high-top sneakers with loose laces. The entire scene is rendered in a mixed-media aesthetic blending sculptural elements with painted surfaces, featuring a tactile, textured look resembling handcrafted metal or ceramic panels with visible scratches and weathered surfaces. The background depicts a surreal, cosmic landscape under a dynamic sky with deep reds, burnt oranges, ochres, and muted teals and blues, featuring a large moon, a red planet, floating rock formations and rugged terrain. Dramatic directional lighting with strong highlights and deep shadows, geometric grid of rectangular tiles and a prominent circular motif, hyper-realistic chiseled-relief texture. An artistic logo in the upper left corner that reads 'IBIB' <lora:kroma-v0.1:1.0> <lora:krea2_Dark-orange:1.0> <lora:krea2_ta86_inkriot_V2:1.0> <lora:KreaComBook_E10:1.0> <lora:YFG-Thorn-Krea2_3.2k-v1:1.0>",
+      "image": "assets/images/uploads/2026-12-03-3620_krea2_turbo_fp8_709206308531891_00001_.png"
+    },
+    {
+      "title": "Example 4 — seed 268022513542264",
+      "positive": "A young boy with messy dark hair and a large nose stands in a relaxed, dancing pose, holding purple over-ear headphones to his head. He wears a colorful tie-dye t-shirt with blue and pink patterns, distressed denim shorts with rolled cuffs, and dirty blue high-top sneakers with loose laces. The entire scene is rendered in a mixed-media aesthetic blending sculptural elements with painted surfaces, featuring a tactile, textured look resembling handcrafted metal or ceramic panels with visible scratches and weathered surfaces. The background depicts a surreal, cosmic landscape under a dynamic sky with deep reds, burnt oranges, ochres, and muted teals and blues, featuring a large moon, a red planet, floating rock formations and rugged terrain. Dramatic directional lighting with strong highlights and deep shadows, geometric grid of rectangular tiles and a prominent circular motif, hyper-realistic chiseled-relief texture. An artistic logo in the upper left corner that reads 'IBIB' <lora:kroma-v0.1:1.0> <lora:krea2_Dark-orange:1.0> <lora:krea2_ta86_inkriot_V2:1.0> <lora:KreaComBook_E10:1.0> <lora:YFG-Thorn-Krea2_3.2k-v1:1.0>",
+      "image": "assets/images/uploads/2026-12-03-3830_krea2_turbo_fp8_268022513542264_00001_.png"
+    }
+  ],
+  "related": [
+    "guardian-of-the-otherworld",
+    "sunset-reaper",
+    "fantasy-landscape"
+  ]
+}
