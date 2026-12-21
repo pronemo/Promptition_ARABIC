@@ -215,6 +215,7 @@ export const CONFIG = {
     { label: "GitHub", path: "https://github.com/pronemo/Promptition_ARABIC", icon: "i-github" },
     { label: "Pinterest", path: "https://www.pinterest.com/pronemo010/", icon: "i-pinterest" },
     { label: "Instagram", path: "https://www.instagram.com/promptitionai/", icon: "i-instagram" },
+    { label: "X", path: "https://x.com/promptition", icon: "i-x" },
   ],
 };
 
