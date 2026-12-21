@@ -12,7 +12,7 @@ import { detailUrl } from "../core/router.js";
 import { t } from "../core/i18n.js";
 import { icon, escapeHtml, render } from "../utils/dom.js";
 import { formatCount, formatDate, truncate } from "../utils/helpers.js";
-import { coverUrl, shotUrl } from "./cover.js";
+import { coverUrl, shotUrl, thumbUrl } from "./cover.js";
 import { ratingStars } from "./rating.js";
 import { favoriteButton } from "./favorites.js";
 import { compareButton } from "./compare.js";
@@ -107,7 +107,7 @@ export function renderDetailHead(item, type, target = "[data-detail-head]") {
   render(container, `
     <div class="detail-head">
       <div class="detail-cover">
-        <img src="${cover}" alt="${escapeHtml(name)}" width="360" height="360" decoding="async" onload="this.parentElement.classList.toggle('is-portrait', this.naturalHeight > this.naturalWidth)">
+        <img src="${cover}"${item.image ? ` onerror="this.onerror=null;this.src='${item.image}'"` : ""} alt="${escapeHtml(name)}" width="360" height="360" decoding="async" onload="this.parentElement.classList.toggle('is-portrait', this.naturalHeight > this.naturalWidth)">
       </div>
       <div class="detail-info">
         ${item.rating != null ? `<div class="detail-sub">${ratingStars(item.rating, { count: item.ratingsCount })}</div>` : ""}
@@ -188,7 +188,7 @@ export function examplesSection(item, type) {
             const label = ex.title || ex.prompt || ex.positive || "Example";
             return `
               <div class="example-card">
-                <div class="ex-cover${ex.image ? " ex-real" : ""}"><img src="${ex.image || shotUrl((item.cover + i) % 12 + 1, truncate(label, 30))}" alt="${escapeHtml(truncate(label, 30))}" loading="lazy" decoding="async"></div>
+                <div class="ex-cover${ex.image ? " ex-real" : ""}"><img src="${ex.image ? thumbUrl(ex.image) : shotUrl((item.cover + i) % 12 + 1, truncate(label, 30))}"${ex.image ? ` onerror="this.onerror=null;this.src='${ex.image}'"` : ""} alt="${escapeHtml(truncate(label, 30))}" loading="lazy" decoding="async"></div>
                 <div class="ex-body"><p class="ex-title">${escapeHtml(truncate(label, 60))}</p></div>
               </div>`;
           })
