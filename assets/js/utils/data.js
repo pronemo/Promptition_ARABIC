@@ -152,7 +152,19 @@ export function byDifficulty(items, levels) {
 /**
  * Sort a list by a named sort key. Supports optional field customisation.
  */
-export function sortItems(items, sortKey = "popular", config = {}) {
+export function sortItems(items, sortKey = "newest", config = {}) {
+  if (sortKey === "newest") {
+    // Newest added first: by `added`/`published`/`released` date when present,
+    // otherwise keep index order (new items are prepended to each index).
+    return items
+      .map((item, index) => ({ item, index }))
+      .sort((a, b) => {
+        const da = a.item.added || a.item.published || a.item.released || "";
+        const db = b.item.added || b.item.published || b.item.released || "";
+        return db.localeCompare(da) || a.index - b.index;
+      })
+      .map(({ item }) => item);
+  }
   const map = {
     popular: (i) => parseCount(i.downloads ?? i.usedBy ?? i.stars ?? i.samples) || i.rating || 0,
     rating: (i) => i.rating || 0,
