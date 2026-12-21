@@ -68,7 +68,7 @@ export const CONFIG = {
       icon: "i-cpu",
       description:
         "Text-to-image and diffusion checkpoints with architectures, quantizations and download links.",
-      sortable: ["popular", "rating", "newest", "downloads", "name"],
+      sortable: ["newest", "popular", "rating", "downloads", "name"],
     },
     {
       type: "tools",
@@ -81,7 +81,7 @@ export const CONFIG = {
       icon: "i-wrench",
       description:
         "Applications, libraries and trainers that power the diffusion ecosystem.",
-      sortable: ["popular", "rating", "newest", "downloads", "name"],
+      sortable: ["newest", "popular", "rating", "downloads", "name"],
     },
     {
       type: "loras",
@@ -94,7 +94,7 @@ export const CONFIG = {
       icon: "i-layers",
       description:
         "Lightweight fine-tunes for style, character and detail that drop into any workflow.",
-      sortable: ["popular", "rating", "downloads", "name"],
+      sortable: ["newest", "popular", "rating", "downloads", "name"],
     },
     {
       type: "prompts",
@@ -107,7 +107,7 @@ export const CONFIG = {
       icon: "i-doc",
       description:
         "A copy-ready prompt library with positive, negative and generator settings.",
-      sortable: ["popular", "rating", "used", "name"],
+      sortable: ["newest", "popular", "rating", "used", "name"],
     },
     {
       type: "styles",
@@ -120,7 +120,7 @@ export const CONFIG = {
       icon: "i-palette",
       description:
         "Recurring visual languages — append a style suffix to any prompt.",
-      sortable: ["popular", "rating", "used", "name"],
+      sortable: ["newest", "popular", "rating", "used", "name"],
     },
     {
       type: "workflows",
@@ -133,7 +133,7 @@ export const CONFIG = {
       icon: "i-node",
       description:
         "Composable node graphs for ComfyUI — from basic generation to advanced conditioning.",
-      sortable: ["popular", "rating", "downloads", "name"],
+      sortable: ["newest", "popular", "rating", "downloads", "name"],
     },
     {
       type: "tutorials",
@@ -146,7 +146,7 @@ export const CONFIG = {
       icon: "i-bookmark",
       description:
         "Step-by-step guides and long-form articles for every skill level.",
-      sortable: ["popular", "rating", "newest", "name"],
+      sortable: ["newest", "popular", "rating", "name"],
     },
     {
       type: "datasets",
@@ -159,7 +159,7 @@ export const CONFIG = {
       icon: "i-database",
       description:
         "Reference corpora used to train and fine-tune modern image models.",
-      sortable: ["popular", "rating", "samples", "name"],
+      sortable: ["newest", "popular", "rating", "samples", "name"],
     },
     {
       type: "nodes",
@@ -172,7 +172,7 @@ export const CONFIG = {
       icon: "i-code",
       description:
         "Custom ComfyUI node packs that extend the platform with new capabilities.",
-      sortable: ["popular", "rating", "stars", "name"],
+      sortable: ["newest", "popular", "rating", "stars", "name"],
     },
   ],
 
