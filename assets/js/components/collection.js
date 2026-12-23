@@ -179,6 +179,70 @@ export class CollectionController {
       <span class="stat-pill"><strong>${this.items.length}</strong><span>${escapeHtml(this.config.label)}</span></span>
       <span class="stat-pill"><strong>${cats}</strong><span>${escapeHtml(t("Categories"))}</span></span>
       <span class="stat-pill"><strong>${escapeHtml(t("Free"))}</strong><span>${escapeHtml(t("resources indexed"))}</span></span>`;
+    this.renderHeroPanel(hero);
+  }
+
+  /**
+   * Quick search + top-category card filling the empty side of the
+   * collection hero. Wired to the same state as the toolbar search and
+   * the sidebar category filters, so both stay in sync.
+   */
+  renderHeroPanel(hero) {
+    let panel = hero.querySelector(".hero-panel");
+    if (!panel) {
+      panel = document.createElement("aside");
+      panel.className = "hero-panel";
+      hero.appendChild(panel);
+      panel.addEventListener("input", (e) => {
+        if (!e.target.matches("[data-hero-search]")) return;
+        this.state.q = e.target.value.trim();
+        this.state.page = 1;
+        if (this.searchInput) this.searchInput.value = e.target.value;
+        this.syncUrl();
+        this.applyFilters();
+      });
+      panel.addEventListener("click", (e) => {
+        const btn = e.target.closest("[data-hero-cat]");
+        if (!btn) return;
+        const value = btn.dataset.heroCat;
+        this.state.category =
+          value && !this.state.category.includes(value) ? [value] : [];
+        this.state.page = 1;
+        this.syncUrl();
+        this.renderCategoryFilters();
+        this.renderHeroPanel(hero);
+        this.applyFilters();
+      });
+    }
+    const counts = new Map();
+    for (const item of this.items) {
+      counts.set(item.category, (counts.get(item.category) || 0) + 1);
+    }
+    const topCats = [...counts.entries()]
+      .filter(([cat]) => cat)
+      .sort((a, b) => b[1] - a[1])
+      .slice(0, 6);
+    const searchValue = panel.querySelector("[data-hero-search]")?.value ?? this.state.q;
+    panel.innerHTML = `
+      <p class="hero-panel-title">${icon("i-search")} ${escapeHtml(t("Search"))} ${escapeHtml(this.config.label)}</p>
+      <div class="input-wrap hero-panel-search">
+        ${icon("i-search")}
+        <input class="input" type="search" data-hero-search value="${escapeHtml(searchValue)}"
+          placeholder="${escapeHtml(t("Search"))}…" aria-label="${escapeHtml(t("Search"))} ${escapeHtml(this.config.label)}">
+      </div>
+      <div class="hero-panel-cats">
+        <button type="button" class="chip${this.state.category.length === 0 ? " is-active" : ""}" data-hero-cat="">
+          ${escapeHtml(t("All categories"))} <span class="count">${this.items.length}</span>
+        </button>
+        ${topCats
+          .map(
+            ([cat, count]) => `
+          <button type="button" class="chip${this.state.category.includes(cat) ? " is-active" : ""}" data-hero-cat="${escapeHtml(cat)}">
+            ${escapeHtml(cat)} <span class="count">${count}</span>
+          </button>`
+          )
+          .join("")}
+      </div>`;
   }
 
   applyFilters() {
@@ -334,6 +398,10 @@ export class CollectionController {
         this.applyFilters();
       }, CONFIG.search.debounceMs);
       this.searchInput.addEventListener("input", run);
+      this.searchInput.addEventListener("input", () => {
+        const heroSearch = qs("[data-hero-search]");
+        if (heroSearch) heroSearch.value = this.searchInput.value;
+      });
       const clearBtn = qs(".js-search-clear", this.searchInput.closest(".input-wrap"));
       if (clearBtn) {
         clearBtn.addEventListener("click", () => {

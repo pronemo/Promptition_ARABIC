@@ -12,7 +12,7 @@ export default {
   "Promptition": "برومبتشن",
   "The AI Resource Library": "مكتبة موارد الذكاء الاصطناعي",
   "Curated models, LoRAs, prompts, styles, tools, workflows and guides for the open diffusion ecosystem.":
-    "نماذج وLoRAs وبرومبتات وأنماط وأدوات وسير عمل وأدلة منتقاة لنظام توليد الصور مفتوح المصدر.",
+    "نماذج و ⁦LoRAs⁩ وبرومبتات وأنماط وأدوات وسير عمل وأدلة منتقاة لنظام توليد الصور مفتوح المصدر.",
   "Skip to content": "تخطَّ إلى المحتوى",
   "Primary": "التنقل الرئيسي",
   "Promptition home": "برومبتشن — الرئيسية",
@@ -50,7 +50,7 @@ export default {
   "Browse": "تصفح",
   "The AI Resource Library": "مكتبة موارد الذكاء الاصطناعي",
   "Curated models, LoRAs, prompts, styles, tools, workflows and guides for the open diffusion ecosystem.":
-    "نماذج منتقاة وLoRAs وبرومبتات وأنماط وأدوات وسير عمل وأدلة للنظام المفتوح لتوليد الصور.",
+    "نماذج منتقاة و ⁦LoRAs⁩ وبرومبتات وأنماط وأدوات وسير عمل وأدلة للنظام المفتوح لتوليد الصور.",
 
   /* -------- Footer -------- */
   "Collections": "المجموعات",
@@ -224,7 +224,7 @@ export default {
 
   /* -------- Search -------- */
   "Search the library": "ابحث في المكتبة",
-  "Search models, LoRAs, prompts…": "ابحث في النماذج وLoRAs والبرومبتات…",
+  "Search models, LoRAs, prompts…": "ابحث في النماذج و ⁦LoRAs⁩ والبرومبتات…",
   "No matches for": "لا نتائج مطابقة لـ",
   "Try the": "جرّب",
   "full search": "البحث الشامل",
@@ -448,7 +448,7 @@ export default {
   "Side-by-side comparison of the resources you've queued.":
     "مقارنة جنبًا إلى جنب للموارد التي أضفتها.",
   "Find anything across the whole library — models, LoRAs, prompts, styles, workflows, tutorials, datasets and nodes.":
-    "ابحث عن أي شيء في المكتبة بأكملها — النماذج وLoRAs والبرومبتات والأنماط وسير العمل والدروس ومجموعات البيانات والعُقد.",
+    "ابحث عن أي شيء في المكتبة بأكملها — النماذج و ⁦LoRAs⁩ والبرومبتات والأنماط وسير العمل والدروس ومجموعات البيانات والعُقد.",
   "Everything you've saved, stored privately in your browser.":
     "كل ما حفظته، مخزّن بشكل خاص في متصفحك.",
   "Every image you've saved from the analyzer — with its colors, styles and generation parameters, kept privately in this browser.":
@@ -550,7 +550,7 @@ export default {
     "أدلة ومقالات معمّقة حول هندسة البرومبتات وسير العمل وتقنيات توليد الصور.",
   "Compare — Promptition": "المقارنة — برومبتشن",
   "Compare up to four resources side by side across models, tools, LoRAs and workflows.":
-    "قارن حتى أربعة موارد جنبًا إلى جنب عبر النماذج والأدوات وLoRAs وسير العمل.",
+    "قارن حتى أربعة موارد جنبًا إلى جنب عبر النماذج والأدوات و ⁦LoRAs⁩ وسير العمل.",
   "Dataset — Promptition": "مجموعة بيانات — برومبتشن",
   "Dataset details.": "تفاصيل مجموعة البيانات.",
   "Datasets — Promptition": "مجموعات البيانات — برومبتشن",
@@ -576,7 +576,7 @@ export default {
   "Prompts — Promptition": "البرومبتات — برومبتشن",
   "Search — Promptition": "البحث — برومبتشن",
   "Search every collection — models, LoRAs, prompts, styles, workflows, tutorials, datasets and nodes.":
-    "ابحث في كل مجموعة — النماذج وLoRAs والبرومبتات والأنماط وسير العمل والدروس ومجموعات البيانات والعُقد.",
+    "ابحث في كل مجموعة — النماذج و ⁦LoRAs⁩ والبرومبتات والأنماط وسير العمل والدروس ومجموعات البيانات والعُقد.",
   "Style — Promptition": "نمط — برومبتشن",
   "Style details.": "تفاصيل النمط.",
   "Styles — Promptition": "الأنماط — برومبتشن",

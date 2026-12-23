@@ -4525,3 +4525,99 @@ html[dir="rtl"] .card-actions { left: auto; right: 0.75rem; }
 }
 .card-action:hover,
 .card-fav:hover { background: rgba(13, 16, 37, 0.68); }
+
+/* ==========================================================================
+   Final visual-fix layer (2026-12-23) — detail icons, full desktop nav,
+   collection hero panel
+   ========================================================================== */
+
+/* 1) Detail action icons: .btn-icon inherited .btn's 1.1rem inline padding,
+   leaving a ~7px content box that max-width:100% shrank the SVG into.
+   Zero the padding and pin the icon at an explicit 22px. */
+.btn-icon { padding: 0; }
+.detail-actions .btn-icon { flex: 0 0 44px; }
+.detail-actions .btn-icon .icon {
+  width: 22px;
+  height: 22px;
+  min-width: 22px;
+  max-width: none;
+  flex: none;
+  color: var(--text);
+  stroke-width: 2.2;
+}
+.detail-actions .btn-icon.is-active .icon { color: #fff; }
+
+/* 2) Top nav: all nine collections visible on desktop, one line.
+   Widen only the header container and compact search/actions. */
+@media (min-width: 861px) {
+  .site-header .container { max-width: 1560px; }
+  .header-inner { gap: var(--sp-3); }
+  .nav {
+    flex: 1 1 auto;
+    justify-content: center;
+    overflow-x: visible;
+    margin-inline: 0;
+    gap: 2px;
+  }
+  .nav-link { padding: 0.45rem 0.55rem; font-size: 0.9rem; }
+  .header-search { width: 170px; }
+  .header-actions { gap: 4px; }
+  .header-actions .icon-btn { width: 36px; height: 36px; }
+}
+@media (min-width: 861px) and (max-width: 1440px) {
+  .header-search { width: 130px; }
+  .nav-link { padding-inline: 0.45rem; font-size: 0.85rem; }
+  .brand { font-size: var(--fs-base); }
+}
+@media (min-width: 861px) and (max-width: 1180px) {
+  .header-search { display: none; }
+  /* compare / gallery / history shortcuts yield to the nine nav items */
+  .header-actions .icon-btn:nth-child(3),
+  .header-actions .icon-btn:nth-child(4),
+  .header-actions .icon-btn:nth-child(5) { display: none; }
+  .nav-link { padding-inline: 0.4rem; font-size: 0.82rem; }
+}
+
+/* 3) Collection hero: quick-search + category card on the empty side.
+   Grid only applies when the panel exists (collection pages). */
+.page-hero-inner:has(.hero-panel) {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 340px;
+  column-gap: var(--sp-6);
+  align-items: center;
+}
+.page-hero-inner:has(.hero-panel) > * { grid-column: 1; }
+.page-hero-inner:has(.hero-panel) > .hero-panel {
+  grid-column: 2;
+  grid-row: 1 / span 4;
+}
+.hero-panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: var(--sp-4);
+  box-shadow: 0 10px 30px rgba(23, 26, 46, 0.10);
+}
+.hero-panel-title {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  font-weight: 700;
+  font-size: var(--fs-sm);
+  color: var(--text);
+  margin-bottom: var(--sp-3);
+}
+.hero-panel-title .icon { width: 17px; height: 17px; color: var(--brand-500); }
+.hero-panel-search { margin-bottom: var(--sp-3); }
+.hero-panel-search .input { width: 100%; }
+.hero-panel-cats { display: flex; flex-wrap: wrap; gap: var(--sp-2); }
+.hero-panel-cats .chip { cursor: pointer; }
+.hero-panel-cats .chip .count { opacity: 0.65; margin-inline-start: 0.3rem; }
+@media (max-width: 860px) {
+  .page-hero-inner:has(.hero-panel) { grid-template-columns: minmax(0, 1fr); }
+  .page-hero-inner:has(.hero-panel) > .hero-panel {
+    grid-column: 1;
+    grid-row: auto;
+    margin-top: var(--sp-3);
+  }
+}

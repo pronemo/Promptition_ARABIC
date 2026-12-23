@@ -23,14 +23,14 @@ export function favoriteButton(type, id, { label = "Favorite" } = {}) {
   btn.dataset.id = id;
   btn.setAttribute("aria-pressed", String(isFav));
   btn.setAttribute("aria-label", isFav ? t("Remove from favorites") : t("Add to favorites"));
-  btn.innerHTML = icon(isFav ? "i-heart-filled" : "i-heart");
+  btn.innerHTML = icon(isFav ? "i-heart-filled" : "i-heart").replace("<svg ", '<svg width="22" height="22" ');
   btn.title = t(label);
   btn.addEventListener("click", () => {
     const nowFav = Favorites.toggle(type, id);
     btn.classList.toggle("is-active", nowFav);
     btn.setAttribute("aria-pressed", String(nowFav));
     btn.setAttribute("aria-label", nowFav ? t("Remove from favorites") : t("Add to favorites"));
-    btn.innerHTML = icon(nowFav ? "i-heart-filled" : "i-heart");
+    btn.innerHTML = icon(nowFav ? "i-heart-filled" : "i-heart").replace("<svg ", '<svg width="22" height="22" ');
     toast(nowFav ? t("Added to favorites") : t("Removed from favorites"), "info");
   });
   return btn;

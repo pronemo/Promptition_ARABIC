@@ -91,7 +91,7 @@ export function compareButton(type, id) {
   btn.setAttribute("aria-pressed", String(active));
   btn.setAttribute("aria-label", active ? t("Remove from compare") : t("Add to compare"));
   btn.title = t("Compare");
-  btn.innerHTML = icon("i-compare");
+  btn.innerHTML = icon("i-compare").replace("<svg ", '<svg width="22" height="22" ');
   btn.addEventListener("click", () => {
     const result = toggleCompare(type, id);
     const nowActive = Compare.has(type, id);
