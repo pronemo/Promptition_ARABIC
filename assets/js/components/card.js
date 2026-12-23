@@ -61,6 +61,9 @@ export function card(item, type) {
     metaItems.push(`<span class="meta-item">${icon("i-cpu")}${escapeHtml(item.params)}</span>`);
   }
 
+  const addedDate = item.added || item.published;
+  const isNew = addedDate && (Date.now() - new Date(addedDate).getTime()) < 60 * 864e5 && (Date.now() - new Date(addedDate).getTime()) >= 0;
+  const flag = item.featured ? t("Featured") : isNew ? t("New") : "";
   const tagChips = tags
     .map((t) => `<span class="badge badge-default">${escapeHtml(t)}</span>`)
     .join("");
@@ -84,6 +87,7 @@ export function card(item, type) {
         </div>
       </div>
       <div class="card-body">
+        ${flag ? `<div class="card-flag-row"><span class="badge card-flag">${escapeHtml(flag)}</span></div>` : ""}
         <h3 class="card-title"><a href="${href}">${name}</a></h3>
         <p class="card-desc">${desc}</p>
         ${tagChips ? `<div class="card-tags">${tagChips}</div>` : ""}

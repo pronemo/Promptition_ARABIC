@@ -100,6 +100,10 @@ export default {
     "كل شيء مجاني وثابت وملك لك. استنسخ المستودع، وتصفح دون اتصال، ولن تفقد مواردك المفضلة مجددًا.",
   "Start searching": "ابدأ البحث",
   "resources indexed": "موارد مفهرسة",
+  "Free": "مجاني",
+  "Featured": "مميز",
+  "New": "جديد",
+  "Categories": "فئات",
   "Built for the diffusion community.": "صُنع لمجتمع توليد الصور.",
 
   "Text-to-image checkpoint": "نموذج توليد صور من نص",

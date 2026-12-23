@@ -4263,3 +4263,143 @@ html[dir="rtl"] .prompt-box {
 
 .example-card .ex-cover.ex-real { aspect-ratio: 3 / 4; }
 .example-card .ex-cover.ex-real img { width: 100%; height: 100%; object-fit: cover; object-position: center 0%; display: block; }
+
+/* ==========================================================================
+   Redesign layer (2026-12-23) — library patterns inspired by Modulify
+   Templates / Landdding (hero panel, stat pills, black pill CTA),
+   Motion-style cards (soft well, inset cover, flag chip) and CTA-Gallery
+   style square icon tiles. Hand-drawn icons only; no copied assets.
+   ========================================================================== */
+
+/* --- Hero: tinted panel, central search, black pill CTA, stat pills --- */
+.hero { padding-block: var(--sp-6) var(--sp-7); }
+.hero-bg { background: var(--bg); border-bottom: none; }
+.hero-inner {
+  background:
+    radial-gradient(560px 300px at 88% -20%, rgba(124, 92, 252, 0.18), transparent 62%),
+    radial-gradient(520px 280px at 4% 110%, rgba(34, 211, 238, 0.14), transparent 60%),
+    linear-gradient(150deg, var(--bg-soft), var(--bg-elev));
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  padding: clamp(1.4rem, 4vw, 3rem);
+  box-shadow: var(--shadow-sm);
+}
+.hero h1 { font-size: clamp(2.1rem, 5vw, 3.6rem); }
+.hero-search {
+  max-width: 620px;
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-full);
+  box-shadow: 0 10px 30px rgba(23, 26, 46, 0.10);
+  padding-block: 0.35rem;
+  padding-inline: 1.1rem;
+}
+.hero-search input { font-size: 1.05rem; }
+.hero-quick .chip {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: 0.42rem 0.95rem;
+  font-size: var(--fs-sm);
+  transition: background-color 180ms var(--ease), color 180ms var(--ease), transform 180ms var(--ease);
+}
+.hero-quick .chip:hover { background: #14141c; color: #fff; transform: translateY(-1px); }
+.hero-cta-row {
+  margin-top: var(--sp-5);
+  display: flex; flex-wrap: wrap; gap: var(--sp-3); align-items: center;
+}
+.btn-cta {
+  background: #14141c; color: #fff; border: 1px solid #14141c;
+  border-radius: var(--radius-full);
+  padding: 0.85rem 1.9rem; font-size: 1rem; font-weight: 700;
+  display: inline-flex; align-items: center; gap: 0.55rem;
+  transition: transform 180ms var(--ease), box-shadow 180ms var(--ease), background-color 180ms var(--ease);
+}
+.btn-cta:hover { background: #000; transform: translateY(-2px); box-shadow: 0 12px 26px rgba(0,0,0,0.22); }
+.btn-pill { border-radius: var(--radius-full); padding: 0.85rem 1.6rem; font-weight: 600; }
+:root[data-theme="dark"] .btn-cta { background: #f4f4f8; color: #14141c; border-color: #f4f4f8; }
+:root[data-theme="dark"] .hero-quick .chip:hover { background: #f4f4f8; color: #14141c; }
+html[dir="rtl"] .btn-cta .icon { transform: scaleX(-1); }
+
+/* Stat pills (hero + collection headers) */
+.stat-pills { margin-top: var(--sp-5); display: flex; flex-wrap: wrap; gap: var(--sp-2); }
+.stat-pill {
+  display: inline-flex; align-items: baseline; gap: 0.45rem;
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius-full); padding: 0.45rem 1rem;
+  font-size: var(--fs-sm); color: var(--text-muted);
+}
+.stat-pill strong { font-size: 1.05rem; font-weight: 800; color: var(--text); unicode-bidi: isolate; }
+.page-hero .stat-pills { margin-top: var(--sp-4); }
+.page-title { font-size: clamp(2rem, 4.4vw, 3.1rem); }
+
+/* --- Cards: soft well, inset cover with shadow, flag chip --- */
+.card {
+  background: var(--bg-soft);
+  border: 1px solid transparent;
+  border-radius: 22px;
+  padding: 10px 10px 4px;
+  transition: transform 180ms var(--ease), box-shadow 180ms var(--ease), background-color 180ms var(--ease);
+}
+.card:hover { transform: translateY(-4px); box-shadow: 0 16px 34px rgba(23, 26, 46, 0.13); border-color: transparent; }
+.card-cover { border-radius: 14px; box-shadow: 0 6px 18px rgba(23, 26, 46, 0.16); }
+.card-body { padding: var(--sp-3) var(--sp-2) var(--sp-3); gap: 6px; }
+.card-title { font-size: 16px; font-weight: 600; line-height: 1.45; }
+.card-desc {
+  font-size: var(--fs-sm); line-height: 1.6;
+  display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden;
+}
+.card-flag {
+  background: #14141c; color: #fff; border-radius: var(--radius-full);
+  padding: 0.28rem 0.8rem; font-size: var(--fs-xs); font-weight: 700;
+}
+
+@media (hover: none) {
+  .card-actions { opacity: 1; transform: none; }
+}
+
+/* --- Filter pills: active = solid black --- */
+.filter-options { flex-direction: row; flex-wrap: wrap; gap: var(--sp-2); }
+.filter-option {
+  border: 1px solid var(--border); border-radius: var(--radius-full);
+  background: var(--surface); padding: 0.45rem 0.95rem; font-weight: 600;
+  transition: background-color 180ms var(--ease), color 180ms var(--ease), border-color 180ms var(--ease);
+}
+.filter-option:hover { background: var(--bg-soft); }
+.filter-option.is-active { background: #14141c; color: #fff; border-color: #14141c; }
+.filter-option .count { margin-inline-start: 0.35rem; color: inherit; opacity: 0.65; }
+.chip.is-active { background: #14141c; border-color: #14141c; color: #fff; }
+:root[data-theme="dark"] .filter-option.is-active,
+:root[data-theme="dark"] .chip.is-active { background: #f4f4f8; color: #14141c; border-color: #f4f4f8; }
+:root[data-theme="dark"] .card-flag { background: #f4f4f8; color: #14141c; }
+
+/* --- Category tiles: 32px rounded-square icon tiles --- */
+.card-tile { border-radius: 20px; background: var(--bg-soft); border-color: transparent; }
+.card-tile:hover { transform: translateY(-3px); }
+.card-tile-icon {
+  width: 32px; height: 32px; border-radius: 10px;
+  background: #14141c; color: #fff;
+  display: inline-flex; align-items: center; justify-content: center;
+}
+:root[data-theme="dark"] .card-tile-icon { background: #f4f4f8; color: #14141c; }
+.cat-icon { width: 18px; height: 18px; }
+
+/* Stats strip as soft wells */
+.stat-box { background: var(--bg-soft); border-color: transparent; border-radius: 20px; padding: var(--sp-5) var(--sp-4); }
+
+/* --- Reveal on scroll (JS adds .reveal; reduced-motion opts out in JS) --- */
+.reveal { opacity: 0; transform: translateY(16px); transition: opacity 480ms var(--ease), transform 480ms var(--ease); }
+.reveal.is-in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  .reveal { opacity: 1; transform: none; transition: none; }
+  .card, .btn-cta, .hero-quick .chip { transition: none; }
+}
+
+/* --- RTL / Arabic typography guards --- */
+html[dir="rtl"] .hero h1,
+html[dir="rtl"] .page-title,
+html[dir="rtl"] .card-title,
+html[dir="rtl"] .stat-value { letter-spacing: normal; }
+html[dir="rtl"] .hero h1 { line-height: 1.35; }
+html[dir="rtl"] .hero-lead { line-height: 1.9; }
+html[dir="rtl"] .card-desc { line-height: 1.7; }
+.card-meta .meta-item, .float-card strong { unicode-bidi: isolate; }

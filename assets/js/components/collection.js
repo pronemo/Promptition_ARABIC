@@ -156,11 +156,29 @@ export class CollectionController {
       this.items = payload.items || [];
       this.renderCategoryFilters();
       this.renderTagFilters();
+      this.renderStatPills();
       this.applyFilters();
       this.setState("ready");
     } catch (err) {
       this.setState("error", err.message || "Failed to load data");
     }
+  }
+
+  /** Stat pills under the collection title (real counts from loaded data). */
+  renderStatPills() {
+    const hero = qs(".page-hero-inner");
+    if (!hero) return;
+    let row = hero.querySelector(".stat-pills");
+    if (!row) {
+      row = document.createElement("div");
+      row.className = "stat-pills";
+      hero.appendChild(row);
+    }
+    const cats = getCategories(this.items).length;
+    row.innerHTML = `
+      <span class="stat-pill"><strong>${this.items.length}</strong><span>${escapeHtml(this.config.label)}</span></span>
+      <span class="stat-pill"><strong>${cats}</strong><span>${escapeHtml(t("Categories"))}</span></span>
+      <span class="stat-pill"><strong>${escapeHtml(t("Free"))}</strong><span>${escapeHtml(t("resources indexed"))}</span></span>`;
   }
 
   applyFilters() {

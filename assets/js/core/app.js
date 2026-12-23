@@ -41,6 +41,7 @@ export async function initApp() {
   initFooter();
   initScrollTop();
   initGlobalSearch();
+  initReveal();
 
   // Lazy-load the remaining global data when the browser is idle so the
   // first paint is never blocked by data fetching.
@@ -54,6 +55,24 @@ export async function initApp() {
   } else {
     initCompareStrip().catch(() => null);
   }
+}
+
+/** Gentle fade/slide-in on scroll; respects prefers-reduced-motion. */
+function initReveal() {
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  if (!("IntersectionObserver" in window)) return;
+  const io = new IntersectionObserver(
+    (entries) => entries.forEach((e) => {
+      if (e.isIntersecting) { e.target.classList.add("is-in"); io.unobserve(e.target); }
+    }),
+    { threshold: 0.08, rootMargin: "0px 0px -4% 0px" }
+  );
+  const watch = (root) => root.querySelectorAll(".home-section, .card, .card-tile, .stat-box, .cta-banner")
+    .forEach((el) => { if (!el.classList.contains("reveal")) { el.classList.add("reveal"); io.observe(el); } });
+  watch(document);
+  new MutationObserver((muts) => muts.forEach((m) => m.addedNodes.forEach((n) => {
+    if (n.nodeType === 1) watch(n.parentElement || document);
+  }))).observe(document.body, { childList: true, subtree: true });
 }
 
 /**
