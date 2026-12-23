@@ -45,23 +45,27 @@ bootDetailPage("prompts", async (item) => {
 });
 
 function promptBoxes(item) {
+  const positive = (item.positive || "").trim();
+  const negative = (item.negative || "").trim();
+  const copyBtn = (value) =>
+    value
+      ? `<button type="button" class="btn btn-soft btn-sm prompt-copy" data-copy-value="${escapeHtml(value).replace(/"/g, "&quot;")}">
+            ${icon("i-copy")} ${escapeHtml(t("Copy"))}
+          </button>`
+      : "";
   return `
     <section class="content-card">
       <h3>${icon("i-doc")} ${escapeHtml(t("Prompt"))}</h3>
       <div class="stack">
         <div class="prompt-box">
           <div class="prompt-box-label"><span class="pos">${icon("i-check")}</span> ${escapeHtml(t("Positive prompt"))}</div>
-          <p>${escapeHtml(item.positive || "")}</p>
-          <button type="button" class="btn btn-soft btn-sm prompt-copy" data-copy-value="${escapeHtml(item.positive || "").replace(/"/g, "&quot;")}">
-            ${icon("i-copy")} ${escapeHtml(t("Copy"))}
-          </button>
+          <p dir="ltr">${escapeHtml(positive)}</p>
+          ${copyBtn(positive)}
         </div>
         <div class="prompt-box">
           <div class="prompt-box-label"><span class="neg">${icon("i-close")}</span> ${escapeHtml(t("Negative prompt"))}</div>
-          <p>${escapeHtml(item.negative || "")}</p>
-          <button type="button" class="btn btn-soft btn-sm prompt-copy" data-copy-value="${escapeHtml(item.negative || "").replace(/"/g, "&quot;")}">
-            ${icon("i-copy")} ${escapeHtml(t("Copy"))}
-          </button>
+          <p dir="ltr">${escapeHtml(negative)}</p>
+          ${copyBtn(negative)}
         </div>
       </div>
     </section>`;

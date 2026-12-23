@@ -4403,3 +4403,125 @@ html[dir="rtl"] .hero h1 { line-height: 1.35; }
 html[dir="rtl"] .hero-lead { line-height: 1.9; }
 html[dir="rtl"] .card-desc { line-height: 1.7; }
 .card-meta .meta-item, .float-card strong { unicode-bidi: isolate; }
+
+/* ==========================================================================
+   Visual fixes layer (2026-12-23) — visitor-review defects after redesign
+   ========================================================================== */
+
+/* 1) Hero visual: keep the OG artwork and floating cards inside the panel */
+.hero-visual img { object-fit: contain; }
+.hero-visual .float-card {
+  max-width: calc(100% - 28px);
+  direction: ltr;
+  text-align: left;
+}
+.hero-visual .float-card strong,
+.hero-visual .float-card small { white-space: nowrap; }
+.hero-visual .fc-1 { top: 12%; left: 14px; }
+.hero-visual .fc-2 { bottom: 14%; right: 14px; }
+
+/* 2) Top nav: never wrap labels; shrink, then scroll horizontally */
+.header-inner { gap: var(--sp-4); }
+.brand { white-space: nowrap; flex: 0 0 auto; }
+.nav {
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  scrollbar-width: none;
+  min-width: 0;
+}
+.nav::-webkit-scrollbar { display: none; }
+.nav-link { white-space: nowrap; flex: 0 0 auto; }
+.header-actions { flex: 0 0 auto; }
+@media (max-width: 1280px) {
+  .nav-link { padding-inline: 0.55rem; font-size: 0.85rem; }
+  .header-inner { gap: var(--sp-3); }
+}
+@media (max-width: 860px) {
+  .nav { overflow-x: visible; }
+}
+
+/* 3) Collection page hero: balanced panel with a decorative visual side */
+.page-hero {
+  background: none;
+  border-bottom: none;
+  padding-block: var(--sp-5) var(--sp-2);
+}
+.page-hero-inner {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(520px 280px at 92% -30%, rgba(124, 92, 252, 0.20), transparent 62%),
+    radial-gradient(460px 260px at 2% 115%, rgba(34, 211, 238, 0.15), transparent 60%),
+    linear-gradient(150deg, var(--bg-soft), var(--bg-elev));
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  padding: clamp(1.4rem, 4vw, 2.6rem);
+  box-shadow: var(--shadow-sm);
+}
+.page-hero-inner::after {
+  content: "";
+  position: absolute;
+  inset-inline-end: -90px;
+  top: -90px;
+  width: 320px;
+  height: 320px;
+  border-radius: 50%;
+  border: 1px solid rgba(124, 92, 252, 0.35);
+  box-shadow: 0 0 0 42px rgba(124, 92, 252, 0.06), 0 0 0 96px rgba(34, 211, 238, 0.05);
+  pointer-events: none;
+}
+.page-hero-inner > * { position: relative; z-index: 1; }
+.page-description { max-width: 62ch; }
+.page-hero .stat-pills { margin-top: var(--sp-2); }
+
+/* 4) Footer: readable brand on dark bg + bidi-safe bottom line */
+.site-footer .brand { color: #ffffff; }
+.site-footer .brand-accent { color: var(--brand-300); }
+.footer-bottom > span {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.35rem;
+  unicode-bidi: isolate;
+}
+.footer-bottom strong { color: var(--footer-heading); }
+.footer-bottom [data-year],
+.footer-bottom [data-total-items],
+.footer-bottom [data-updated] { unicode-bidi: isolate; }
+
+/* 5) Detail actions + prompt boxes */
+.detail-actions .btn-icon {
+  width: 44px;
+  height: 44px;
+  color: var(--text);
+  border-color: var(--border-strong);
+  background: var(--bg-soft);
+}
+.detail-actions .btn-icon .icon { width: 20px; height: 20px; stroke-width: 2; }
+.detail-actions .btn-icon:hover {
+  color: var(--brand-600);
+  border-color: var(--brand-400);
+  background: var(--brand-50);
+}
+.detail-actions .btn-icon.is-active {
+  color: #fff;
+  background: var(--brand-500);
+  border-color: var(--brand-500);
+}
+.prompt-box p {
+  direction: ltr;
+  text-align: left;
+  unicode-bidi: isolate;
+}
+.prompt-copy { inset-inline-end: var(--sp-3); right: auto; }
+
+/* 6) Card placeholder cover: actions clear of the initials, readable chips */
+.card-actions { left: auto; right: var(--sp-3); }
+html[dir="rtl"] .card-actions { left: auto; right: 0.75rem; }
+.card-action,
+.card-fav {
+  background: rgba(13, 16, 37, 0.48);
+  border-color: rgba(255, 255, 255, 0.4);
+}
+.card-action:hover,
+.card-fav:hover { background: rgba(13, 16, 37, 0.68); }

@@ -69,7 +69,7 @@ export function coverUrl(item) {
   <circle cx="560" cy="60" r="150" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="2"/>
   <circle cx="560" cy="60" r="110" fill="none" stroke="#ffffff" stroke-opacity="0.16" stroke-width="2"/>
   <circle cx="30" cy="390" r="130" fill="#0d1025" fill-opacity="0.18"/>
-  <text x="36" y="330" font-family="Segoe UI, Arial, sans-serif" font-size="120" font-weight="700" fill="#ffffff" fill-opacity="0.96" letter-spacing="6">${text}</text>
+  <text x="40" y="338" font-family="Segoe UI, Arial, sans-serif" font-size="76" font-weight="700" fill="#ffffff" fill-opacity="0.96" letter-spacing="4">${safeText(text)}</text>
 </svg>`;
 
   return `data:image/svg+xml,${encodeURIComponent(svg)}`;
